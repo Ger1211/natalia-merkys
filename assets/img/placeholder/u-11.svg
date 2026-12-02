@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-label="Placeholder: UGC 11 9:16">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6e0d4"/>
+      <stop offset="1" stop-color="#cfc6b4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#g)"/>
+  <rect x="43.2" y="76.8" width="993.6" height="1766.4" fill="none" stroke="#00000022" stroke-width="1"/>
+  <text x="50%" y="947.75" text-anchor="middle" fill="#3a342c" font-family="Georgia, 'Times New Roman', serif" font-size="49" letter-spacing="8.82">NATALIA MERKYS</text>
+  <text x="50%" y="993.6" text-anchor="middle" fill="#3a342c88" font-family="Arial, sans-serif" font-size="21" letter-spacing="2.52">1080 × 1920 · UGC 11 9:16</text>
+</svg>
