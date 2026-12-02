@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Natalia Merkys — 3 propuestas de portfolio</title>
+  <meta name="description" content="Tres propuestas de portfolio para Natalia Merkys, modelo plus size y creadora de contenido UGC.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <style>
+    :root { --bg:#101010; --ink:#f2ede3; --mut:#a09a8e; --line:#2a2824; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font: 400 16px/1.65 system-ui, "Segoe UI", Arial, sans-serif; }
+    .wrap { max-width: 1180px; margin-inline:auto; padding: 56px 24px 80px; }
+    .kicker { font-size:.75rem; letter-spacing:.24em; text-transform:uppercase; color:var(--mut); }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height:1.05; margin: 12px 0 8px; font-weight: 700; letter-spacing:-.02em; }
+    h1 em { font-style: italic; font-weight: 500; color:#c9a97a; }
+    .sub { max-width: 60ch; color: var(--mut); margin: 0 0 48px; }
+    .grid { display:grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#161616; display:flex; flex-direction:column; }
+    .card:hover { border-color:#4a463e; }
+    .shot { aspect-ratio: 16/11; position:relative; overflow:hidden; border-bottom:1px solid var(--line); }
+    .body { padding: 22px; display:flex; flex-direction:column; gap: 12px; flex:1; }
+    .body h2 { margin:0; font-size:1.25rem; letter-spacing:-.01em; }
+    .body .pos { color:#c9a97a; font-size:.85rem; }
+    .body p { margin:0; color:var(--mut); font-size:.95rem; }
+    .body ul { margin:0; padding:0; list-style:none; display:grid; gap:6px; font-size:.9rem; color:var(--ink); }
+    .body ul li::before { content:"— "; color:#c9a97a; }
+    .cta { margin-top:auto; display:inline-block; text-align:center; padding:13px 18px; border:1px solid #4a463e; border-radius:10px; color:var(--ink); text-decoration:none; font-size:.95rem; transition: background .2s, border-color .2s; }
+    .cta:hover { background:#242220; border-color:var(--ink); }
+    .note { margin-top:36px; color:var(--mut); font-size:.9rem; max-width: 70ch; }
+    .note a { color:var(--ink); }
+    @media (max-width: 900px) { .grid { grid-template-columns:1fr; } }
+
+    /* mini mocks */
+    .m { position:absolute; inset:0; }
+    /* A · editorial */
+    .m-a { background:#f6f2ec; color:#17140f; padding:18px 20px; display:flex; flex-direction:column; gap:10px; font-family:Georgia, serif; }
+    .m-a .top { display:flex; justify-content:space-between; font-size:8px; letter-spacing:.22em; text-transform:uppercase; font-family:Arial, sans-serif; }
+    .m-a .name { font-size:34px; line-height:.95; font-style:italic; margin-top:2px; }
+    .m-a .rule { height:1px; background:#d9d2c6; }
+    .m-a .photo { flex:1; background: linear-gradient(135deg,#e6dfd2,#cdc2ae); border:1px solid #d9d2c6; }
+    /* B · creator */
+    .m-b { background:#fdf8f2; color:#121212; padding:16px 18px; font-family:Arial, sans-serif; overflow:hidden; }
+    .m-b .blob { position:absolute; right:-30px; top:-40px; width:140px; height:140px; border-radius:50%; background:#ffd84d; }
+    .m-b .nm { position:relative; font-size:11px; font-weight:800; background:#ffd84d; border:2px solid #121212; width:34px; height:34px; display:grid; place-items:center; border-radius:9px; transform:rotate(-4deg); }
+    .m-b .name { position:relative; font-weight:800; font-size:26px; line-height:.95; text-transform:uppercase; margin-top:10px; letter-spacing:-.02em; }
+    .m-b .name .o { color:transparent; -webkit-text-stroke:1.5px #121212; }
+    .m-b .strip { position:absolute; bottom:14px; left:-10px; right:-10px; background:#f4532f; border-block:2px solid #121212; height:26px; transform:rotate(-1.5deg); }
+    /* C · luxe */
+    .m-c { background:#0c0b0a; color:#efe7dc; padding:18px 20px; font-family:Georgia, serif; display:flex; flex-direction:column; gap:8px; }
+    .m-c .top { font-size:8px; letter-spacing:.24em; text-transform:uppercase; color:#8a8378; font-family:Arial, sans-serif; }
+    .m-c .name { font-size:30px; line-height:.95; }
+    .m-c .name em { font-style:italic; color:#c9a97a; }
+    .m-c .photo { flex:1; background: linear-gradient(160deg,#221e19,#14110e); border:1px solid #2a2621; }
+    .m-c .meta { font-size:8px; letter-spacing:.22em; text-transform:uppercase; color:#c9a97a; font-family:Arial, sans-serif; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Portfolio — Natalia Merkys · Modelo plus size &amp; creadora de contenido UGC</p>
+  <h1>Tres propuestas, <em>una elección.</em></h1>
+  <p class="sub">
+    Mismo contenido, misma arquitectura de venta, tres estilos profesionales distintos.
+    Nati elige una, se promueve a la raíz y las otras dos se descartan.
+  </p>
+
+  <div class="grid">
+    <article class="card">
+      <div class="shot"><div class="m m-a">
+        <div class="top"><span>Natalia Merkys®</span><span>Bs. As. — AR</span></div>
+        <div class="name">Natalia</div>
+        <div class="rule"></div>
+        <div class="photo"></div>
+      </div></div>
+      <div class="body">
+        <h2>A · Editorial</h2>
+        <span class="pos">Prestigio — “modelo de agencia”</span>
+        <p>Papel y tinta con acento vino. Serif display, grillas asimétricas, numeración de revista independiente.</p>
+        <ul>
+          <li>Hairlines y tipografía con tracking</li>
+          <li>Índices numerados por sección</li>
+          <li>Atemporal y seria</li>
+        </ul>
+        <a class="cta" href="propuesta-editorial/">Ver propuesta A →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="shot"><div class="m m-b">
+        <div class="blob"></div>
+        <div class="nm">NM</div>
+        <div class="name">Natalia<span class="o"><br>Merkys</span></div>
+        <div class="strip"></div>
+      </div></div>
+      <div class="body">
+        <h2>B · Creator</h2>
+        <span class="pos">Conversión — economía de creadores</span>
+        <p>Marfil, tinta y coral. Grotesca display, cards redondeadas, marquee de marcas y reels protagonistas.</p>
+        <ul>
+          <li>CTA siempre visible</li>
+          <li>Packs de servicios con proceso claro</li>
+          <li>Energética, moderna, cercana</li>
+        </ul>
+        <a class="cta" href="propuesta-creator/">Ver propuesta B →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="shot"><div class="m m-c">
+        <div class="top">Portfolio ’26</div>
+        <div class="name">Natalia<br><em>Merkys.</em></div>
+        <div class="photo"></div>
+        <div class="meta">Agenda 2026/27 — Bs. As.</div>
+      </div></div>
+      <div class="body">
+        <h2>C · Luxe</h2>
+        <span class="pos">Exclusividad — trabajo de autor</span>
+        <p>Negro profundo, crema y champagne. Bodoni de alto contraste, secciones numeradas, superposiciones fotográficas.</p>
+        <ul>
+          <li>Hero cinematográfico full-screen</li>
+          <li>Tipografía serif de alto contraste</li>
+          <li>Sensual, premium, nocturna</li>
+        </ul>
+        <a class="cta" href="propuesta-luxe/">Ver propuesta C →</a>
+      </div>
+    </article>
+  </div>
+
+  <p class="note">
+    Screenshots de comparación (390 / 768 / 1440 px) en la carpeta <a href="comparativa/">comparativa/</a>.
+    Guía de reemplazo de contenido: <a href="CONTENIDO.md">CONTENIDO.md</a>.
+  </p>
+</div>
+</body>
+</html>
