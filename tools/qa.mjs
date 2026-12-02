@@ -126,6 +126,51 @@ for (const path of pages) {
     report(lbClosed, "lightbox cierra");
   }
 
+  // Contraste WCAG de las 3 paletas
+  const contrast = await page.evaluate(() => {
+    const parse = (c) => {
+      const m = c.match(/rgba?\(([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:[,\s/]+([\d.]+))?\)/);
+      return m ? { r: +m[1], g: +m[2], b: +m[3], a: m[4] === undefined ? 1 : +m[4] } : null;
+    };
+    const lum = ({ r, g, b }) => {
+      const f = (v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; };
+      return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b);
+    };
+    const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((m, n) => n - m); return (x + 0.05) / (y + 0.05); };
+    const bgOf = (el) => {
+      let node = el;
+      while (node && node !== document.documentElement) {
+        const c = parse(getComputedStyle(node).backgroundColor);
+        if (c && c.a > 0.85) return c;
+        node = node.parentElement;
+      }
+      return parse(getComputedStyle(document.body).backgroundColor);
+    };
+    const check = (sel) => {
+      const el = document.querySelector(sel);
+      if (!el) return null;
+      const cs = getComputedStyle(el);
+      const fg = parse(cs.color);
+      const bg = bgOf(el);
+      if (!fg || !bg) return null;
+      const size = parseFloat(cs.fontSize);
+      const large = size >= 24 || (parseInt(cs.fontWeight, 10) >= 700 && size >= 18.66);
+      const r = ratio({ ...fg, a: 1 }, bg);
+      return { sel, r: +r.toFixed(2), need: large ? 3 : 4.5 };
+    };
+    const targets = [".label", ".label.accent", ".section-index", ".section-note", ".btn-c.coral", ".sec-num", ".sec-note", ".svc-desc", ".chip.coral", ".marca-chip", ".ugc .sec-title"];
+    const out = {};
+    for (const p of ["1", "2", "3"]) {
+      document.documentElement.dataset.palette = p;
+      out[p] = targets.map(check).filter(Boolean);
+    }
+    document.documentElement.dataset.palette = "1";
+    return out;
+  });
+  const contrastFails = Object.entries(contrast)
+    .flatMap(([p, items]) => items.filter((i) => i.r < i.need).map((i) => `paleta ${p}: ${i.sel} ${i.r}:1 (mín ${i.need})`));
+  report(contrastFails.length === 0, `contraste AA en las 3 paletas${contrastFails.length ? " → " + contrastFails.join(" · ") : ""}`);
+
   // Filtros
   const filters = page.locator("[data-filters]");
   if (await filters.count()) {

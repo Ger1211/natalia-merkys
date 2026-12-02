@@ -27,17 +27,42 @@
 }
 
 :root {
-  --cream: #fdf8f2;
-  --cream-2: #f6efe4;
-  --ink: #121212;
-  --coral: #f4532f;
-  --butter: #ffd84d;
-  --white: #ffffff;
   --display: "Bricolage Grotesque", "Arial Black", Arial, sans-serif;
   --text: "Inter", "Helvetica Neue", Arial, sans-serif;
   --pad: clamp(20px, 4vw, 56px);
   --r: 20px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Paleta 1 · Cherry Clásico */
+  --cream: #f3eade;
+  --cream-2: #e7d9c6;
+  --ink: #121010;
+  --coral: #8e1b2b;
+  --butter: #e0cfb4;
+  --white: #fbf6ee;
+  --on-accent: #f7f0e6;
+}
+
+/* Paleta 2 · Cherry Vivo */
+html[data-palette="2"] {
+  --cream: #efe0cb;
+  --cream-2: #fff7ea;
+  --ink: #0f0e0d;
+  --coral: #b01e35;
+  --butter: #e3cfae;
+  --white: #fffcf6;
+  --on-accent: #fff7ea;
+}
+
+/* Paleta 3 · Negro & Cherry */
+html[data-palette="3"] {
+  --cream: #e9dcc8;
+  --cream-2: #f7efe2;
+  --ink: #0b0a0a;
+  --coral: #a8202f;
+  --butter: #d9c4a3;
+  --white: #fbf4e9;
+  --on-accent: #f7efe2;
 }
 
 * { box-sizing: border-box; }
@@ -56,7 +81,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-::selection { background: var(--coral); color: var(--ink); }
+::selection { background: var(--coral); color: var(--on-accent); }
 
 img { display: block; max-width: 100%; }
 a { color: inherit; }
@@ -114,7 +139,7 @@ a { color: inherit; }
 .btn-c:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
 .btn-c:active { transform: translate(2px, 2px); box-shadow: 0 0 0 var(--ink); }
 
-.btn-c.coral { background: var(--coral); color: var(--ink); }
+.btn-c.coral { background: var(--coral); color: var(--on-accent); }
 .btn-c.ink { background: var(--ink); color: var(--cream); }
 
 /* ── Header ─────────────────────────────────────────────────── */
@@ -276,7 +301,7 @@ a { color: inherit; }
   place-items: center;
   border-radius: 50%;
   background: var(--coral);
-  color: var(--ink);
+  color: var(--on-accent);
   font-size: 1.2rem;
   border: 3px solid var(--ink);
   box-shadow: 3px 3px 0 var(--ink);
@@ -422,7 +447,7 @@ a { color: inherit; }
   font: 700 0.875rem/1 var(--text);
 }
 .chip.butter { background: var(--butter); }
-.chip.coral { background: var(--coral); }
+.chip.coral { background: var(--coral); color: var(--on-accent); }
 
 /* ── Medidas ────────────────────────────────────────────────── */
 .medidas { background: var(--butter); border-block: 2px solid var(--ink); }
@@ -520,6 +545,7 @@ a { color: inherit; }
   border-radius: 50%;
   background: var(--coral);
   border: 3px solid var(--ink);
+  color: var(--on-accent);
   font-size: 1.1rem;
 }
 .reel-card .dur {
@@ -726,6 +752,7 @@ a { color: inherit; }
   border-radius: 50%;
   background: var(--coral);
   border: 3px solid var(--ink);
+  color: var(--on-accent);
   font-size: 1rem;
 }
 .ugc-grid .dur {
@@ -811,3 +838,31 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
 @media (max-width: 420px) {
   .masonry, .ugc-grid { columns: 1; }
 }
+
+/* ?? Selector de paleta (revisi?n) ???????????????????????????? */
+.palette-chip {
+  position: fixed;
+  left: 14px;
+  bottom: max(14px, env(safe-area-inset-bottom, 0px));
+  z-index: 60;
+  display: flex;
+  gap: 2px;
+  padding: 4px;
+  background: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 4px 4px 0 var(--ink);
+}
+.palette-chip button {
+  min-width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 999px;
+  background: none;
+  color: var(--cream);
+  font: 800 0.75rem/1 var(--display);
+  cursor: pointer;
+}
+.palette-chip button[aria-pressed="true"] { background: var(--butter); color: var(--ink); }
+
+@media print { .palette-chip { display: none; } }
