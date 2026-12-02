@@ -43,16 +43,6 @@ const shots = [
   { page: "propuesta-luxe/", name: "c-luxe", w: 1440, h: 900 },
   { page: "propuesta-luxe/", name: "c-luxe-mobile", w: 390, h: 844 },
   { page: "propuesta-luxe/modelaje.html", name: "c-luxe-modelaje", w: 1440, h: 900 },
-  // Paletas
-  { page: "propuesta-editorial/", q: "?p=1", name: "paleta-1-a-editorial", w: 1440, h: 900 },
-  { page: "propuesta-editorial/", q: "?p=2", name: "paleta-2-a-editorial", w: 1440, h: 900 },
-  { page: "propuesta-editorial/", q: "?p=3", name: "paleta-3-a-editorial", w: 1440, h: 900 },
-  { page: "propuesta-creator/", q: "?p=1", name: "paleta-1-b-creator", w: 1440, h: 900 },
-  { page: "propuesta-creator/", q: "?p=2", name: "paleta-2-b-creator", w: 1440, h: 900 },
-  { page: "propuesta-creator/", q: "?p=3", name: "paleta-3-b-creator", w: 1440, h: 900 },
-  { page: "propuesta-luxe/", q: "?p=1", name: "paleta-1-c-luxe", w: 1440, h: 900 },
-  { page: "propuesta-luxe/", q: "?p=2", name: "paleta-2-c-luxe", w: 1440, h: 900 },
-  { page: "propuesta-luxe/", q: "?p=3", name: "paleta-3-c-luxe", w: 1440, h: 900 },
 ];
 
 for (const s of shots) {

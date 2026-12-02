@@ -19,21 +19,17 @@ Cada propuesta es un diseño completo e independiente (3 páginas: home, modelaj
 GitHub Pages deploya desde `main` (raíz), sin build. Para actualizar: commit y `git push origin main`;
 el sitio se reconstruye solo en ~1 minuto.
 
-## Paletas
+## Color
 
-Las tres propuestas comparten la base **negro · cherry · beige**, en tres recetas:
+Esquema único en todo el sitio: **negro `#0B0A0A` · beige `#E9DCC8` · cherry**
+(`#D9576A` sobre negro, `#A8202F` sobre beige).
 
-| # | Nombre | Característica |
-|---|---|---|
-| 1 | Cherry Clásico | beige papel, cherry profundo, sólo acentos |
-| 2 | Hueso & Cherry | beige hueso casi blanco, negro puro, cherry profundo: la más limpia |
-| 3 | Negro & Cherry | beige más profundo y cherry oscuro; C ya es nocturna |
+- **A · Editorial**: beige papel, tinta negra, cherry en acentos.
+- **B · Estudio**: fondo negro, tipografía beige, títulos/subtítulos y marcos en cherry,
+  con bloques beige alternados (≈50% negro / 50% beige).
+- **C · Luxe**: negro dominante, beige y cherry.
 
-Se cambian con el chip `01 · 02 · 03` (abajo a la izquierda) o por URL: `?p=1`, `?p=2`, `?p=3`.
-La elección persiste en `localStorage`. Default: paleta 1.
-
-Para eliminar el selector antes de publicar la versión final: borrar `shared/js/palette.js`, su `<script>`
-en las 9 páginas y el bloque `.palette-chip` de los tres CSS.
+Sin selector de paleta ni variantes: una sola combinación por propuesta.
 
 ## Cómo verlo
 

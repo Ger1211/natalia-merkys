@@ -158,18 +158,13 @@ for (const path of pages) {
       const r = ratio({ ...fg, a: 1 }, bg);
       return { sel, r: +r.toFixed(2), need: large ? 3 : 4.5 };
     };
-    const targets = [".label", ".label.accent", ".section-index", ".section-note", ".btn-c.coral", ".sec-num", ".sec-note", ".svc-desc", ".chip.coral", ".marca-chip", ".ugc .sec-title", ".band .sec-title", ".band .label", ".work .t", ".spec-desc", ".page-desc"];
-    const out = {};
-    for (const p of ["1", "2", "3"]) {
-      document.documentElement.dataset.palette = p;
-      out[p] = targets.map(check).filter(Boolean);
-    }
-    document.documentElement.dataset.palette = "1";
-    return out;
+    const targets = [".label", ".label.accent", ".section-index", ".section-note", ".btn-c.coral", ".sec-num", ".sec-note", ".svc-desc", ".chip.coral", ".marca-chip", ".ugc .sec-title", ".band .sec-title", ".band .label", ".work .t", ".spec-desc", ".page-desc", ".sec-title", ".page-title", ".section--inverse .lead", ".section--inverse .label", ".section--inverse .sec-title"];
+    return targets.map(check).filter(Boolean);
   });
-  const contrastFails = Object.entries(contrast)
-    .flatMap(([p, items]) => items.filter((i) => i.r < i.need).map((i) => `paleta ${p}: ${i.sel} ${i.r}:1 (mín ${i.need})`));
-  report(contrastFails.length === 0, `contraste AA en las 3 paletas${contrastFails.length ? " → " + contrastFails.join(" · ") : ""}`);
+  const contrastFails = contrast
+    .filter((i) => i.r < i.need)
+    .map((i) => `${i.sel} ${i.r}:1 (mín ${i.need})`);
+  report(contrastFails.length === 0, `contraste AA del esquema único${contrastFails.length ? " → " + contrastFails.join(" · ") : ""}`);
 
   // Filtros
   const filters = page.locator("[data-filters]");
