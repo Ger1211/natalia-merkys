@@ -46,6 +46,7 @@ Fuentes woff2 self-hosted en `assets/fonts/`.
 
 ```sh
 node tools/serve.mjs            # servidor
+node tools/qa.mjs               # QA: overflow, fuentes, menú, filtros, lightbox, touch, sin JS
 node tools/screenshots.mjs      # regenera comparativa/ (requiere npm i playwright-core)
 npx lighthouse http://localhost:8080/propuesta-editorial/ --view=false
 ```

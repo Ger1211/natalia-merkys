@@ -17,12 +17,15 @@ const pages = [
 
 const browser = await chromium.launch({ channel: "msedge", headless: true });
 let failures = 0;
+const failed = [];
+let current = "";
 const report = (ok, msg) => {
   console.log(`${ok ? "✓" : "✗"} ${msg}`);
-  if (!ok) failures++;
+  if (!ok) { failures++; failed.push(`${current} → ${msg}`); }
 };
 
 for (const path of pages) {
+  current = path;
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
   const page = await ctx.newPage();
   const errors = [];
@@ -68,8 +71,8 @@ for (const path of pages) {
   report(state.fonts, `fuentes cargadas (${state.displayFont.split(",")[0]})`);
   report(errors.length === 0, `sin errores de consola${errors.length ? ` → ${errors[0]}` : ""}`);
 
-  // Menú mobile
-  const mctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  // Menú mobile + checks táctiles (390px, touch)
+  const mctx = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
   const mp = await mctx.newPage();
   await mp.goto(`${base}/${path}`, { waitUntil: "networkidle" });
   const burger = mp.locator("[data-menu-toggle]");
@@ -81,7 +84,36 @@ for (const path of pages) {
     const closed = await mp.evaluate(() => !document.querySelector(".menu.is-open"));
     report(closed, "menú mobile cierra");
   }
+
+  const mob = await mp.evaluate(() => ({
+    overflow: document.scrollingElement.scrollWidth - window.innerWidth,
+    hoverNone: matchMedia("(hover: none)").matches,
+    smallTargets: [...document.querySelectorAll("[data-filter], [data-menu-toggle]")].filter((el) => {
+      const r = el.getBoundingClientRect();
+      return r.width > 0 && Math.round(r.height) < 44;
+    }).length,
+    capOpacity: (() => {
+      const cap = document.querySelector(".cap, .work-item figcaption, .select-item figcaption");
+      return cap ? getComputedStyle(cap).opacity : null;
+    })(),
+  }));
+  report(mob.overflow <= 1, `mobile 390 sin scroll horizontal (${mob.overflow}px)`);
+  report(mob.smallTargets === 0, `targets táctiles ≥44px (chicos: ${mob.smallTargets})`);
+  if (mob.hoverNone && mob.capOpacity !== null) {
+    report(Number(mob.capOpacity) === 1, `epígrafe visible en touch (opacity ${mob.capOpacity})`);
+  }
   await mctx.close();
+
+  // Progressive enhancement: sin JS el contenido no queda oculto
+  const njctx = await browser.newContext({ viewport: { width: 390, height: 844 }, javaScriptEnabled: false });
+  const nj = await njctx.newPage();
+  await nj.goto(`${base}/${path}`, { waitUntil: "load" });
+  const noJsOpacity = await nj.evaluate(() => {
+    const el = document.querySelector("h1[data-reveal], section [data-reveal]") || document.querySelector("h1");
+    return el ? getComputedStyle(el).opacity : "0";
+  });
+  report(noJsOpacity === "1", `visible sin JS (opacity ${noJsOpacity})`);
+  await njctx.close();
 
   // Lightbox (antes de los filtros, que ocultan items)
   const lbTrigger = page.locator("[data-lightbox-img]").first();
@@ -111,5 +143,9 @@ for (const path of pages) {
 }
 
 await browser.close();
+if (failed.length) {
+  console.log("\nFallas:");
+  for (const f of failed) console.log(" - " + f);
+}
 console.log(failures === 0 ? "\nQA OK — sin fallas" : `\nQA con ${failures} falla(s)`);
 process.exit(failures ? 1 : 0);
