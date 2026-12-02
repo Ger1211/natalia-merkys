@@ -5,7 +5,8 @@
    El atributo hidden controla la visibilidad (sin transiciones que rompan el foco). */
 (() => {
   document.querySelectorAll("[data-filters]").forEach((group) => {
-    const items = document.querySelectorAll(group.dataset.filters);
+    const container = document.querySelector(group.dataset.filters);
+    const items = container ? container.querySelectorAll("[data-category]") : [];
     const buttons = group.querySelectorAll("[data-filter]");
     if (!items.length || !buttons.length) return;
 

@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-natalia",
+  "version": "1.0.0",
+  "description": "Tres propuestas de sitio para **Natalia Merkys**, modelo plus size y creadora de contenido UGC. Cada propuesta es un diseño completo e independiente (3 páginas: home, modelaje, ugc), con el mismo contenido y la misma arquitectura de venta:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}
