@@ -49,14 +49,14 @@
   --accent: #8e1b2b;
 }
 
-/* Paleta 2 · Cherry Vivo */
+/* Paleta 2 · Hueso & Cherry */
 html[data-palette="2"] {
-  --paper: #efe0cb;
-  --paper-2: #e2cfb2;
-  --ink: #0f0e0d;
-  --ink-2: #6b6053;
-  --line: #dcc9ae;
-  --accent: #b01e35;
+  --paper: #faf6ee;
+  --paper-2: #f0e9dd;
+  --ink: #0e0e0e;
+  --ink-2: #57524b;
+  --line: #e5dccd;
+  --accent: #7a1626;
 }
 
 /* Paleta 3 · Negro & Cherry */

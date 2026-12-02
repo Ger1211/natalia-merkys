@@ -26,7 +26,7 @@ Las tres propuestas comparten la base **negro · cherry · beige**, en tres rece
 | # | Nombre | Característica |
 |---|---|---|
 | 1 | Cherry Clásico | beige papel, cherry profundo, sólo acentos |
-| 2 | Cherry Vivo | beige cálido, cherry saturado en bloques |
+| 2 | Hueso & Cherry | beige hueso casi blanco, negro puro, cherry profundo: la más limpia |
 | 3 | Negro & Cherry | beige más profundo y cherry oscuro; C ya es nocturna |
 
 Se cambian con el chip `01 · 02 · 03` (abajo a la izquierda) o por URL: `?p=1`, `?p=2`, `?p=3`.

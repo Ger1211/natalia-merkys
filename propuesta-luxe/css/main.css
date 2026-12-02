@@ -41,14 +41,14 @@
   --line: rgb(233 220 200 / 0.16);
 }
 
-/* Paleta 2 · Cherry Vivo */
+/* Paleta 2 · Hueso & Cherry */
 html[data-palette="2"] {
-  --bg: #0b0a0a;
-  --bg-2: #1a1210;
-  --cream: #efe0cb;
-  --champagne: #e0606f;
-  --muted: #c2ab92;
-  --line: rgb(239 224 203 / 0.16);
+  --bg: #0a0a0a;
+  --bg-2: #141312;
+  --cream: #faf6ee;
+  --champagne: #ce5a64;
+  --muted: #b5ac9f;
+  --line: rgb(250 246 238 / 0.16);
 }
 
 /* Paleta 3 · Negro & Cherry */
