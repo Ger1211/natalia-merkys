@@ -1,7 +1,7 @@
 # Inventario de contenido — Natalia Merkys
 
 Todo lo marcado en el HTML con `data-edit` hay que confirmarlo o reemplazarlo.
-Los valores de abajo son **de ejemplo** y están repetidos en las tres propuestas.
+Los valores de abajo son **de ejemplo**.
 
 ## Datos de la modelo
 
@@ -31,13 +31,14 @@ Placeholders SVG en `assets/img/placeholder/`. Para reemplazar: archivo con el m
 nombre (jpg/webp) o cambiar el `src` en el HTML. Los ratios son los del diseño:
 si las fotos reales tienen otro encuadre, se recortan con `object-fit: cover` sin romper nada.
 
-| Prefijo | Ratio | Slots |
+| Uso | Ratio | Slots |
 |---|---|---|
-| `a-*` (propuesta A) | 3:4, 21:9 | `a-hero`, `a-about`, `a-select-*` |
-| `b-*` (propuesta B) | 9:16, 3:4, 1:1 | `b-hero-reel`, `b-polaroid-*`, `b-card-*` |
-| `c-*` (propuesta C) | 21:9, 3:4, 2:3 | `c-hero-poster`, `c-mosaic-*` |
-| `m-*` (modelaje, compartidas) | 3:4, 2:3, 4:5, 1:1, 16:9 | `m-01` … `m-12` |
-| `u-*` (UGC, compartidas) | 9:16, 4:5, 1:1 | `u-01` … `u-12` |
+| Hero | 4:5 | `a-hero` |
+| Modelaje | 3:4 | `m-01` … `m-12` (home usa `m-01`, `m-05`, `m-09`) |
+| UGC | 9:16 | `u-01` … `u-12` |
+
+Los slots `b-*`, `c-*` y `m-0x` que no se usan quedaron en la carpeta de placeholders sin uso:
+se pueden borrar o reciclar cuando se carguen las fotos reales.
 
 Regenerar placeholders (si se agregan slots):
 
@@ -48,16 +49,17 @@ node tools/generate-placeholders.mjs
 ## Textos pendientes
 
 - Experiencia previa de Nati (hoy el about dice "empecé creando mi propia marca": ajustar a su historia real).
-- Marcas con las que trabajó (hoy `MARCA 01…04`).
-- Packs de servicios: **sin precio** por decisión explícita. El CTA es "Presupuesto a medida".
-- Números/estadísticas si los quiere sumar (años de experiencia, cantidad de campañas).
+- Marcas con las que trabajó (si las quiere listar, se agrega una franja).
+- Servicios: **sin precio** por decisión explícita. El CTA es "Presupuesto a medida".
+- Números/estadísticas si las quiere sumar (años de experiencia, cantidad de campañas).
+
+## Video
+
+Los reels hoy son placeholders de imagen. Para video real, en cada reel reemplazar
+`data-lightbox-img="…svg"` por `data-lightbox-video="…mp4"` y dejar la imagen como `poster`.
+El reproductor (`<dialog>`) ya funciona sin cambios.
 
 ## Fuentes
 
-En `assets/fonts/`, woff2 self-hosted (subset latin):
-
-- A · Editorial: Instrument Serif + Inter Tight
-- B · Creator: Bricolage Grotesque + Inter
-- C · Luxe: Bodoni Moda + Manrope
-
+En `assets/fonts/`, woff2 self-hosted (subset latin): **Archivo** (display) + **Inter** (texto).
 Para actualizar: `node tools/fetch-fonts.mjs`.

@@ -4,15 +4,9 @@ import { chromium } from "playwright-core";
 
 const base = process.argv[2] || "http://localhost:8765";
 const pages = [
-  "propuesta-editorial/",
-  "propuesta-editorial/modelaje.html",
-  "propuesta-editorial/ugc.html",
-  "propuesta-creator/",
-  "propuesta-creator/modelaje.html",
-  "propuesta-creator/ugc.html",
-  "propuesta-luxe/",
-  "propuesta-luxe/modelaje.html",
-  "propuesta-luxe/ugc.html",
+  "",
+  "modelaje.html",
+  "ugc.html",
 ];
 
 const browser = await chromium.launch({ channel: "msedge", headless: true });

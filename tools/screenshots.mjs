@@ -1,4 +1,4 @@
-// Genera screenshots comparativos de las tres propuestas en comparativa/.
+// Genera screenshots de referencia del sitio en comparativa/.
 // Uso: node tools/screenshots.mjs [baseURL]
 // Requiere: npm i -D playwright-core (usa Chrome instalado)
 import { mkdirSync } from "node:fs";
@@ -34,15 +34,11 @@ if (!browser) {
 }
 
 const shots = [
-  { page: "propuesta-editorial/", name: "a-editorial", w: 1440, h: 900 },
-  { page: "propuesta-editorial/", name: "a-editorial-mobile", w: 390, h: 844 },
-  { page: "propuesta-editorial/modelaje.html", name: "a-editorial-modelaje", w: 1440, h: 900 },
-  { page: "propuesta-creator/", name: "b-creator", w: 1440, h: 900 },
-  { page: "propuesta-creator/", name: "b-creator-mobile", w: 390, h: 844 },
-  { page: "propuesta-creator/ugc.html", name: "b-creator-ugc", w: 1440, h: 900 },
-  { page: "propuesta-luxe/", name: "c-luxe", w: 1440, h: 900 },
-  { page: "propuesta-luxe/", name: "c-luxe-mobile", w: 390, h: 844 },
-  { page: "propuesta-luxe/modelaje.html", name: "c-luxe-modelaje", w: 1440, h: 900 },
+  { page: "", name: "home", w: 1440, h: 900 },
+  { page: "", name: "home-mobile", w: 390, h: 844 },
+  { page: "modelaje.html", name: "modelaje", w: 1440, h: 900 },
+  { page: "ugc.html", name: "ugc", w: 1440, h: 900 },
+  { page: "ugc.html", name: "ugc-mobile", w: 390, h: 844 },
 ];
 
 for (const s of shots) {
