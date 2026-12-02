@@ -8,7 +8,7 @@ Cada propuesta es un diseño completo e independiente (3 páginas: home, modelaj
 | Propuesta | Posicionamiento | Carpeta |
 |---|---|---|
 | A · Editorial | Prestigio, "modelo de agencia" | `propuesta-editorial/` |
-| B · Creator | Encaje con marcas, conversión UGC | `propuesta-creator/` |
+| B · Estudio | Sistema, dirección de arte | `propuesta-creator/` |
 | C · Luxe | Exclusividad, trabajo de autor | `propuesta-luxe/` |
 
 ## Publicado

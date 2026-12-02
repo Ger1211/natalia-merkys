@@ -39,13 +39,13 @@
     .m-a .name { font-size:34px; line-height:.95; font-style:italic; margin-top:2px; }
     .m-a .rule { height:1px; background:#d9d2c6; }
     .m-a .photo { flex:1; background: linear-gradient(135deg,#e6dfd2,#cdc2ae); border:1px solid #d9d2c6; }
-    /* B · creator */
-    .m-b { background:#fdf8f2; color:#121212; padding:16px 18px; font-family:Arial, sans-serif; overflow:hidden; }
-    .m-b .blob { position:absolute; right:-30px; top:-40px; width:140px; height:140px; border-radius:50%; background:#ffd84d; }
-    .m-b .nm { position:relative; font-size:11px; font-weight:800; background:#ffd84d; border:2px solid #121212; width:34px; height:34px; display:grid; place-items:center; border-radius:9px; transform:rotate(-4deg); }
-    .m-b .name { position:relative; font-weight:800; font-size:26px; line-height:.95; text-transform:uppercase; margin-top:10px; letter-spacing:-.02em; }
-    .m-b .name .o { color:transparent; -webkit-text-stroke:1.5px #121212; }
-    .m-b .strip { position:absolute; bottom:14px; left:-10px; right:-10px; background:#f4532f; border-block:2px solid #121212; height:26px; transform:rotate(-1.5deg); }
+    /* B · estudio */
+    .m-s { background:#faf6ee; color:#0e0e0e; padding:16px 18px; font-family:Arial, sans-serif; display:flex; flex-direction:column; gap:10px; }
+    .m-s .top { display:flex; justify-content:space-between; font-size:8px; letter-spacing:.18em; text-transform:uppercase; }
+    .m-s .name { font-size:22px; font-weight:800; line-height:1.02; letter-spacing:-.035em; }
+    .m-s .lines { display:grid; gap:7px; margin-top:2px; }
+    .m-s .lines span { height:1px; background:#e5dccd; }
+    .m-s .band { height:28px; background:#7a1626; margin-top:auto; }
     /* C · luxe */
     .m-c { background:#0c0b0a; color:#efe7dc; padding:18px 20px; font-family:Georgia, serif; display:flex; flex-direction:column; gap:8px; }
     .m-c .top { font-size:8px; letter-spacing:.24em; text-transform:uppercase; color:#8a8378; font-family:Arial, sans-serif; }
@@ -86,20 +86,20 @@
     </article>
 
     <article class="card">
-      <div class="shot"><div class="m m-b">
-        <div class="blob"></div>
-        <div class="nm">NM</div>
-        <div class="name">Natalia<span class="o"><br>Merkys</span></div>
-        <div class="strip"></div>
+      <div class="shot"><div class="m m-s">
+        <div class="top"><span>Natalia Merkys</span><span>Bs. As.</span></div>
+        <div class="name">Modelo plus size &amp; contenido UGC.</div>
+        <div class="lines"><span></span><span></span></div>
+        <div class="band"></div>
       </div></div>
       <div class="body">
-        <h2>B · Creator</h2>
-        <span class="pos">Conversión — economía de creadores</span>
-        <p>Marfil, tinta y coral. Grotesca display, cards redondeadas, marquee de marcas y reels protagonistas.</p>
+        <h2>B · Estudio</h2>
+        <span class="pos">Sistema — dirección de arte</span>
+        <p>Hueso, negro y cherry. Grilla estricta de 12 columnas, sans display, hairlines y cero radios: el más sistemático y sobrio.</p>
         <ul>
-          <li>CTA siempre visible</li>
-          <li>Packs de servicios con proceso claro</li>
-          <li>Energética, moderna, cercana</li>
+          <li>Grilla editorial y jerarquía tipográfica</li>
+          <li>Servicios como ficha técnica</li>
+          <li>Una sola banda cherry como acento</li>
         </ul>
         <a class="cta" href="propuesta-creator/index.html">Ver propuesta B →</a>
       </div>

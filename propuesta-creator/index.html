@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script>document.documentElement.classList.add("js")</script>
   <script src="../shared/js/palette.js"></script>
-  <title>Natalia Merkys — Modelo plus size & UGC</title>
-  <meta name="description" content="Natalia Merkys, modelo plus size y creadora de contenido UGC. Contenido auténtico, estético y estratégico para marcas.">
+  <title>Natalia Merkys — Modelo & Creadora de contenido UGC</title>
+  <meta name="description" content="Natalia Merkys, modelo plus size y creadora de contenido UGC en Buenos Aires. Campañas, e-commerce y contenido para marcas.">
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/main.css">
   <script src="../shared/js/nav.js" defer></script>
@@ -16,7 +16,7 @@
 <body>
 
 <header class="site-head">
-  <a class="brand" href="index.html" aria-label="Inicio">NM</a>
+  <a class="wordmark" href="index.html">Natalia Merkys</a>
   <nav class="head-nav" aria-label="Principal">
     <a href="modelaje.html">Modelaje</a>
     <a href="ugc.html">UGC</a>
@@ -24,277 +24,207 @@
     <a href="#medidas">Medidas</a>
     <a href="#servicios">Servicios</a>
   </nav>
-  <div class="head-cta">
-    <a class="btn-c coral" href="#contacto">Hablemos ✦</a>
+  <div class="head-meta">
+    <span class="label">Bs. As. — AR</span>
+    <a class="head-cta" href="#contacto">Hablemos</a>
     <button class="burger" type="button" data-menu-toggle="#menu" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-        <path d="M3 6h18M3 12h18M3 18h18"/>
-      </svg>
+      <span></span><span></span>
     </button>
   </div>
 </header>
 
 <nav class="menu" id="menu" aria-label="Menú móvil">
-  <a href="modelaje.html">Modelaje →</a>
-  <a href="ugc.html">UGC →</a>
-  <a href="#sobre-mi">Sobre mí →</a>
-  <a href="#medidas">Medidas →</a>
-  <a href="#servicios">Servicios →</a>
-  <a href="#contacto">Hablemos →</a>
+  <a href="modelaje.html"><span class="n">01</span> Modelaje</a>
+  <a href="ugc.html"><span class="n">02</span> UGC</a>
+  <a href="#sobre-mi"><span class="n">03</span> Sobre mí</a>
+  <a href="#medidas"><span class="n">04</span> Medidas</a>
+  <a href="#servicios"><span class="n">05</span> Servicios</a>
+  <a href="#contacto"><span class="n">06</span> Contacto</a>
 </nav>
 
 <main>
   <!-- Hero -->
-  <section class="hero">
+  <section class="hero container">
     <div class="hero-copy">
-      <span class="pill" data-reveal><span class="dot" aria-hidden="true"></span> Disponible para proyectos 2026</span>
+      <p class="label hero-index" data-reveal>01 — Portafolio 2026</p>
       <h1 class="hero-title" data-reveal style="--d:.06s">
-        <span class="line">Natalia</span>
-        <span class="line outline">Merkys</span>
+        Modelo plus size &amp; creadora de contenido <em>UGC</em>.
       </h1>
       <p class="hero-sub" data-reveal style="--d:.12s">
-        Modelo plus size &amp; creadora de contenido UGC en Buenos Aires.
-        Contenido auténtico, estético y estratégico para tu marca.
+        Campañas, e-commerce y contenido auténtico para marcas de moda, beauty y lifestyle.
+        Presencial en estudio, locación o exteriores.
       </p>
-      <div class="hero-ctas" data-reveal style="--d:.18s">
-        <a class="btn-c ink" href="#trabajo">Mirá mi trabajo ↓</a>
-        <a class="btn-c coral" href="#contacto">Hablemos ✦</a>
-      </div>
-      <div class="hero-tags" data-reveal style="--d:.24s">
-        <span class="chip butter">MODELAJE</span>
-        <span class="chip">CONTENIDO UGC</span>
-        <span class="chip coral">VIVOS</span>
-        <span class="chip">FASHION · BEAUTY · LIFESTYLE</span>
-      </div>
+      <a class="btn" href="#contacto" data-reveal style="--d:.18s">Hablemos de tu proyecto</a>
     </div>
-    <div class="hero-visual" data-reveal style="--d:.1s">
-      <figure class="hero-reel" data-lightbox-img="../assets/img/placeholder/b-hero-reel.svg" data-lightbox-caption="Reel — Campaña UGC">
-        <img src="../assets/img/placeholder/b-hero-reel.svg" alt="Reel destacado de UGC" fetchpriority="high">
-        <span class="play" aria-hidden="true"><span>▶</span></span>
-        <span class="dur">00:24</span>
-      </figure>
-      <span class="hero-badge" aria-hidden="true">UGC 9:16</span>
-      <figure class="hero-polaroid">
-        <img src="../assets/img/placeholder/b-polaroid-01.svg" alt="Polaroid de campaña" loading="lazy">
-        <figcaption>campaña 2026 ✦</figcaption>
-      </figure>
-    </div>
+    <figure class="hero-figure" data-reveal style="--d:.1s">
+      <img src="../assets/img/placeholder/a-hero.svg" alt="Retrato de Natalia Merkys" fetchpriority="high">
+      <figcaption class="label">Retrato — Buenos Aires, 2026</figcaption>
+    </figure>
+    <dl class="hero-facts" data-reveal style="--d:.22s">
+      <div><dt>Especialidad</dt><dd>Modelaje &amp; UGC</dd></div>
+      <div><dt>Formato</dt><dd>Campaña · E-commerce · Reels</dd></div>
+      <div><dt>Base</dt><dd data-edit>Buenos Aires, AR</dd></div>
+    </dl>
   </section>
 
-  <!-- Marquee -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>Modelaje <span class="sep">✦</span> Contenido UGC <span class="sep">✦</span> Vivos <span class="sep">✦</span> Fashion <span class="sep">✦</span> Beauty <span class="sep">✦</span> Lifestyle <span class="sep">✦</span>&nbsp;</span>
-      <span>Modelaje <span class="sep">✦</span> Contenido UGC <span class="sep">✦</span> Vivos <span class="sep">✦</span> Fashion <span class="sep">✦</span> Beauty <span class="sep">✦</span> Lifestyle <span class="sep">✦</span>&nbsp;</span>
-    </div>
-  </div>
-
-  <!-- Marcas -->
-  <section class="marcas container">
-    <p class="label" data-reveal>Trabajé con</p>
-    <div class="marcas-row" data-reveal style="--d:.06s">
-      <span class="marca-chip" data-edit>Marca 01</span>
-      <span class="marca-chip" data-edit>Marca 02</span>
-      <span class="marca-chip" data-edit>Marca 03</span>
-      <span class="marca-chip" data-edit>Marca 04</span>
-      <span class="marca-chip" data-edit>+ tu marca</span>
-    </div>
-  </section>
-
-  <!-- Sobre mí -->
+  <!-- 02 · Sobre mí -->
   <section class="section container" id="sobre-mi">
-    <div class="sec-head" data-reveal>
-      <p class="label">Sobre mí</p>
-      <h2 class="sec-title">Hola, soy <em>Nati</em> 👋</h2>
+    <div class="section-head">
+      <div class="sec-label" data-reveal><span class="sec-num">02</span><span class="sec-name">Sobre mí</span></div>
+      <h2 class="sec-title" data-reveal>Delante y detrás de cámara.</h2>
     </div>
-    <div class="about-grid">
-      <div class="polaroid-stack" data-reveal>
-        <figure class="p1"><img src="../assets/img/placeholder/b-polaroid-01.svg" alt="Polaroid de campaña" loading="lazy"><figcaption>campaña ✦ 2026</figcaption></figure>
-        <figure class="p2"><img src="../assets/img/placeholder/b-polaroid-02.svg" alt="Polaroid de backstage" loading="lazy"><figcaption>backstage ✦</figcaption></figure>
-        <figure class="p3"><img src="../assets/img/placeholder/b-polaroid-03.svg" alt="Polaroid de UGC" loading="lazy"><figcaption>ugc day ✦</figcaption></figure>
-      </div>
-      <div class="about-card" data-reveal style="--d:.08s">
-        <h3>Modelo plus size &amp; creadora UGC</h3>
-        <p>Empecé creando mi propia marca, así que conozco el oficio completo: dirigir una sesión, hablar a cámara, editar un reel y pensar qué contenido convierte.</p>
-        <p>Hoy trabajo con marcas de moda, beauty y lifestyle: les creo contenido auténtico que se siente real y vende de verdad.</p>
-        <div class="chips">
-          <span class="chip butter" data-edit>Altura 160 cm</span>
-          <span class="chip coral" data-edit>Busto 110 · Cintura 92 · Cadera 121</span>
-          <span class="chip" data-edit>Talle 48/50</span>
-          <span class="chip" data-edit>Calzado 39</span>
-          <span class="chip" data-edit>Bs. As.</span>
+    <div class="section-body">
+      <div class="col-main">
+        <p class="lead" data-reveal>Me llamo Natalia. Soy modelo plus size y creadora de contenido UGC.</p>
+        <div class="body-copy" data-reveal>
+          <p>Empecé creando mi propia marca, así que conozco el oficio completo: dirigir una sesión, hablar a cámara, editar un reel y pensar qué contenido convierte.</p>
+          <p>Hoy trabajo con marcas de moda, beauty y lifestyle creando contenido que se siente real — y vende de verdad. <strong>Mi foco:</strong> autenticidad, estética y estrategia en la misma pieza.</p>
         </div>
       </div>
+      <dl class="ficha col-side" data-reveal>
+        <div><dt>Altura</dt><dd data-edit>160 cm</dd></div>
+        <div><dt>Busto</dt><dd data-edit>110 cm</dd></div>
+        <div><dt>Cintura</dt><dd data-edit>92 cm</dd></div>
+        <div><dt>Cadera</dt><dd data-edit>121 cm</dd></div>
+        <div><dt>Zona</dt><dd data-edit>CABA / GBA</dd></div>
+      </dl>
     </div>
   </section>
 
-  <!-- Medidas -->
-  <section class="section medidas" id="medidas">
-    <div class="container">
-      <div class="sec-head" data-reveal>
-        <p class="label">Datos técnicos</p>
-        <h2 class="sec-title">Medidas</h2>
-      </div>
-      <div class="medidas-grid">
-        <div class="medida" data-reveal><p class="label">Altura</p><p class="num" data-edit>160 <small>cm</small></p></div>
-        <div class="medida" data-reveal style="--d:.06s"><p class="label">Busto</p><p class="num" data-edit>110 <small>cm</small></p></div>
-        <div class="medida" data-reveal style="--d:.12s"><p class="label">Cintura</p><p class="num" data-edit>92 <small>cm</small></p></div>
-        <div class="medida" data-reveal style="--d:.18s"><p class="label">Cadera</p><p class="num" data-edit>121 <small>cm</small></p></div>
-      </div>
+  <!-- 03 · Medidas -->
+  <section class="section container" id="medidas">
+    <div class="section-head">
+      <div class="sec-label" data-reveal><span class="sec-num">03</span><span class="sec-name">Medidas &amp; talles</span></div>
+      <h2 class="sec-title" data-reveal>Datos técnicos para castings y producciones.</h2>
+    </div>
+    <div class="section-body">
+      <dl class="hero-facts col-wide" style="margin:0; grid-column: 1 / -1;" data-reveal>
+        <div><dt>Altura</dt><dd data-edit>160 cm</dd></div>
+        <div><dt>Busto · Cintura · Cadera</dt><dd data-edit>110 · 92 · 121 cm</dd></div>
+        <div><dt>Talles</dt><dd data-edit>8 · 48/50 · 39</dd></div>
+      </dl>
     </div>
   </section>
 
-  <!-- Trabajo -->
+  <!-- 04 · Modelaje -->
   <section class="section container" id="trabajo">
-    <div class="sec-head" data-reveal>
-      <p class="label">Portfolio</p>
-      <h2 class="sec-title">Modelaje <em>reciente</em></h2>
-      <p class="sec-note">Campañas, e-commerce y editoriales. Tocá una foto para verla en grande.</p>
+    <div class="section-head">
+      <div class="sec-label" data-reveal><span class="sec-num">04</span><span class="sec-name">Modelaje</span></div>
+      <h2 class="sec-title" data-reveal>Trabajo seleccionado.</h2>
     </div>
-    <div class="card-grid">
-      <figure class="card" data-reveal data-lightbox-img="../assets/img/placeholder/m-01.svg" data-lightbox-caption="Campaña — Estudio">
-        <img src="../assets/img/placeholder/m-01.svg" alt="Campaña en estudio" loading="lazy"><span class="tag">Campaña</span>
-        <figcaption>Campaña — Estudio <span class="go" aria-hidden="true">↗</span></figcaption>
+    <div class="grid-3">
+      <figure class="work" data-reveal data-lightbox-img="../assets/img/placeholder/m-01.svg" data-lightbox-caption="Campaña — Estudio">
+        <div class="ph"><img src="../assets/img/placeholder/m-01.svg" alt="Campaña en estudio" loading="lazy"></div>
+        <figcaption><span class="t">Campaña — Estudio</span><span class="y">2026</span></figcaption>
       </figure>
-      <figure class="card" data-reveal style="--d:.06s" data-lightbox-img="../assets/img/placeholder/m-05.svg" data-lightbox-caption="Fashion — Locación">
-        <img src="../assets/img/placeholder/m-05.svg" alt="Fashion en locación" loading="lazy"><span class="tag">Fashion</span>
-        <figcaption>Fashion — Locación <span class="go" aria-hidden="true">↗</span></figcaption>
+      <figure class="work" data-reveal style="--d:.06s" data-lightbox-img="../assets/img/placeholder/m-05.svg" data-lightbox-caption="Fashion — Locación">
+        <div class="ph"><img src="../assets/img/placeholder/m-05.svg" alt="Fashion en locación" loading="lazy"></div>
+        <figcaption><span class="t">Fashion — Locación</span><span class="y">2026</span></figcaption>
       </figure>
-      <figure class="card" data-reveal style="--d:.12s" data-lightbox-img="../assets/img/placeholder/m-09.svg" data-lightbox-caption="Beauty — Close-up">
-        <img src="../assets/img/placeholder/m-09.svg" alt="Beauty close-up" loading="lazy"><span class="tag">Beauty</span>
-        <figcaption>Beauty — Close-up <span class="go" aria-hidden="true">↗</span></figcaption>
+      <figure class="work" data-reveal style="--d:.12s" data-lightbox-img="../assets/img/placeholder/m-09.svg" data-lightbox-caption="Beauty — Close-up">
+        <div class="ph"><img src="../assets/img/placeholder/m-09.svg" alt="Beauty close-up" loading="lazy"></div>
+        <figcaption><span class="t">Beauty — Close-up</span><span class="y">2025</span></figcaption>
       </figure>
     </div>
-    <p style="margin-top: 32px;" data-reveal>
-      <a class="btn-c" href="modelaje.html">Ver modelaje completo →</a>
+    <p style="margin-top: clamp(24px, 3vw, 36px);" data-reveal>
+      <a class="text-link" href="modelaje.html">Ver portfolio completo <span aria-hidden="true">→</span></a>
     </p>
   </section>
 
-  <!-- UGC -->
-  <section class="section ugc" id="ugc">
+  <!-- 05 · UGC -->
+  <section class="section band" id="ugc">
     <div class="container">
-      <div class="sec-head" data-reveal>
-        <p class="label">Para tu marca</p>
-        <h2 class="sec-title">Contenido <em>UGC</em></h2>
-        <p class="sec-note">Videos y fotos listos para publicar o pautar. Yo pongo las ideas, el guion, la cámara y la edición.</p>
+      <div class="section-head">
+        <div class="sec-label" data-reveal><span class="sec-num">05</span><span class="sec-name">Contenido UGC</span></div>
+        <h2 class="sec-title" data-reveal>Videos y fotos listos para publicar o pautar.</h2>
       </div>
-      <div class="ugc-row">
-        <figure class="reel-card" data-reveal data-lightbox-img="../assets/img/placeholder/u-01.svg" data-lightbox-caption="UGC — Skincare en local">
-          <img src="../assets/img/placeholder/u-01.svg" alt="Reel de skincare" loading="lazy">
-          <span class="play" aria-hidden="true"><span>▶</span></span>
-          <span class="dur">00:24</span>
-          <figcaption class="title">Skincare — En local</figcaption>
+      <div class="grid-3">
+        <figure class="work" data-reveal>
+          <button class="reel" type="button" data-lightbox-img="../assets/img/placeholder/u-01.svg" data-lightbox-caption="UGC — Skincare en local" aria-label="Ver: Skincare en local">
+            <img src="../assets/img/placeholder/u-01.svg" alt="Video UGC de skincare" loading="lazy">
+            <span class="play" aria-hidden="true"><span>▶</span></span>
+            <span class="dur">00:24</span>
+          </button>
+          <figcaption><span class="t">Skincare — En local</span><span class="y">00:24</span></figcaption>
         </figure>
-        <figure class="reel-card" data-reveal style="--d:.08s" data-lightbox-img="../assets/img/placeholder/u-02.svg" data-lightbox-caption="UGC — Haul de moda">
-          <img src="../assets/img/placeholder/u-02.svg" alt="Reel de haul de moda" loading="lazy">
-          <span class="play" aria-hidden="true"><span>▶</span></span>
-          <span class="dur">00:31</span>
-          <figcaption class="title">Moda — Haul</figcaption>
+        <figure class="work" data-reveal style="--d:.06s">
+          <button class="reel" type="button" data-lightbox-img="../assets/img/placeholder/u-02.svg" data-lightbox-caption="UGC — Haul de moda" aria-label="Ver: Haul de moda">
+            <img src="../assets/img/placeholder/u-02.svg" alt="Video UGC de haul de moda" loading="lazy">
+            <span class="play" aria-hidden="true"><span>▶</span></span>
+            <span class="dur">00:31</span>
+          </button>
+          <figcaption><span class="t">Moda — Haul</span><span class="y">00:31</span></figcaption>
         </figure>
-        <figure class="reel-card" data-reveal style="--d:.16s" data-lightbox-img="../assets/img/placeholder/u-04.svg" data-lightbox-caption="UGC — GRWM">
-          <img src="../assets/img/placeholder/u-04.svg" alt="Reel GRWM" loading="lazy">
-          <span class="play" aria-hidden="true"><span>▶</span></span>
-          <span class="dur">00:42</span>
-          <figcaption class="title">Beauty — GRWM</figcaption>
+        <figure class="work" data-reveal style="--d:.12s">
+          <button class="reel" type="button" data-lightbox-img="../assets/img/placeholder/u-04.svg" data-lightbox-caption="UGC — GRWM" aria-label="Ver: GRWM">
+            <img src="../assets/img/placeholder/u-04.svg" alt="Video UGC GRWM" loading="lazy">
+            <span class="play" aria-hidden="true"><span>▶</span></span>
+            <span class="dur">00:42</span>
+          </button>
+          <figcaption><span class="t">Beauty — GRWM</span><span class="y">00:42</span></figcaption>
         </figure>
       </div>
-      <p style="margin-top: 32px;" data-reveal>
-        <a class="btn-c ink" href="ugc.html">Ver todo el UGC →</a>
+      <p style="margin-top: clamp(24px, 3vw, 36px);" data-reveal>
+        <a class="text-link" href="ugc.html" style="border-color: currentColor;">Ver todo el UGC <span aria-hidden="true">→</span></a>
       </p>
     </div>
   </section>
 
-  <!-- Servicios -->
+  <!-- 06 · Servicios -->
   <section class="section container" id="servicios">
-    <div class="sec-head" data-reveal>
-      <p class="label">Servicios</p>
-      <h2 class="sec-title">Elegí tu <em>plan</em></h2>
-      <p class="sec-note">Presupuesto a medida según el proyecto. Modalidad remunerada y/o canje.</p>
+    <div class="section-head">
+      <div class="sec-label" data-reveal><span class="sec-num">06</span><span class="sec-name">Servicios</span></div>
+      <h2 class="sec-title" data-reveal>Qué puedo hacer por tu marca.</h2>
     </div>
-    <div class="svc-grid">
-      <article class="svc-card" data-reveal>
-        <span class="num" aria-hidden="true">01</span>
-        <h3>Modelaje</h3>
-        <p>Campañas, e-commerce, fashion &amp; lifestyle, presencial o remoto.</p>
-        <ul>
-          <li>Sesión completa en estudio, locación o exteriores</li>
-          <li>Cambios de look</li>
-          <li>Entrega de material seleccionado</li>
-        </ul>
-        <a class="go" href="#contacto">Presupuesto a medida →</a>
+    <div class="spec">
+      <article class="spec-row" data-reveal>
+        <span class="spec-num">01</span>
+        <h3 class="spec-title">Modelaje</h3>
+        <p class="spec-desc">Campañas, e-commerce y editorial. Sesión completa con cambios de look y entrega de material seleccionado, en estudio, locación o exteriores.</p>
+        <a class="spec-link" href="#contacto" aria-label="Presupuesto de modelaje">Presupuesto</a>
       </article>
-      <article class="svc-card" data-reveal style="--d:.08s">
-        <span class="num" aria-hidden="true">02</span>
-        <h3>Contenido UGC</h3>
-        <p>Videos y fotos para tu marca, listos para publicar o pautar.</p>
-        <ul>
-          <li>Ideas &amp; guion de reels/TikTok</li>
-          <li>Grabación 9:16 + contenido en local</li>
-          <li>Edición orgánica</li>
-        </ul>
-        <a class="go" href="#contacto">Presupuesto a medida →</a>
+      <article class="spec-row" data-reveal>
+        <span class="spec-num">02</span>
+        <h3 class="spec-title">Contenido UGC</h3>
+        <p class="spec-desc">Ideas, guion y grabación de reels/TikTok, edición orgánica y contenido en local. Entregado en 9:16, listo para publicar o pautar.</p>
+        <a class="spec-link" href="#contacto" aria-label="Presupuesto de contenido UGC">Presupuesto</a>
       </article>
-      <article class="svc-card" data-reveal style="--d:.16s">
-        <span class="num" aria-hidden="true">03</span>
-        <h3>Vivos &amp; campañas</h3>
-        <p>Venta en vivo y conducción de transmisiones para tu marca.</p>
-        <ul>
-          <li>Presentación de productos en lives</li>
-          <li>Interacción con la audiencia</li>
-          <li>Pack mensual de contenido</li>
-        </ul>
-        <a class="go" href="#contacto">Presupuesto a medida →</a>
+      <article class="spec-row" data-reveal>
+        <span class="spec-num">03</span>
+        <h3 class="spec-title">Vivos &amp; conducción</h3>
+        <p class="spec-desc">Presentación y venta de productos en transmisiones en vivo, con interacción con la audiencia para generar confianza de compra.</p>
+        <a class="spec-link" href="#contacto" aria-label="Presupuesto de vivos">Presupuesto</a>
       </article>
     </div>
-
-    <div class="sec-head" style="margin-top: clamp(48px, 7vw, 80px);" data-reveal>
-      <p class="label">Proceso</p>
-      <h2 class="sec-title">Cómo <em>trabajo</em></h2>
-    </div>
-    <div class="steps">
-      <div class="step" data-reveal>
-        <span class="n" aria-hidden="true">1</span>
-        <h3>Nos conocemos</h3>
-        <p>Me contás tu producto y tu objetivo por mail o WhatsApp. Brief simple, sin vueltas.</p>
-      </div>
-      <div class="step" data-reveal style="--d:.08s">
-        <span class="n" aria-hidden="true">2</span>
-        <h3>Te propongo</h3>
-        <p>Ideas, guion y presupuesto a medida. Ajustamos hasta que cierre.</p>
-      </div>
-      <div class="step" data-reveal style="--d:.16s">
-        <span class="n" aria-hidden="true">3</span>
-        <h3>Produzco</h3>
-        <p>Grabo, edito y te entrego material listo para publicar o pautar.</p>
-      </div>
+    <div class="spec-foot" data-reveal>
+      <p>Modalidad remunerada y/o canje, según el proyecto. Sin tarifas cerradas: contame qué necesitás y te armo una propuesta a medida.</p>
+      <a class="btn btn--solid" href="#contacto">Pedir presupuesto a medida</a>
     </div>
   </section>
 
-  <!-- Contacto -->
-  <section class="section contact" id="contacto">
-    <div class="container">
-      <p class="label" data-reveal>Contacto</p>
-      <h2 class="contact-title" data-reveal style="--d:.06s">
-        ¿Hacemos algo<br><span class="outline">lindo?</span>
-      </h2>
-      <p class="contact-sub" data-reveal style="--d:.12s">
-        Contame tu proyecto y te respondo dentro de las 48 hs.
-        Presupuesto a medida, sin compromiso.
-      </p>
-      <div class="contact-row" data-reveal style="--d:.18s">
-        <a class="btn-c coral" href="https://wa.me/5491100000000" data-edit rel="noopener">WhatsApp ✦</a>
-        <a class="btn-c" href="mailto:nataliamerkys@gmail.com" data-edit>nataliamerkys@gmail.com</a>
-        <a class="pill" href="https://instagram.com/natalia.merkys" data-edit rel="noopener">@natalia.merkys</a>
-        <a class="pill" href="https://tiktok.com/@natalia.merkys" data-edit rel="noopener">@natalia.merkys</a>
-      </div>
+  <!-- 07 · Contacto -->
+  <section class="section container" id="contacto">
+    <div class="section-head">
+      <div class="sec-label" data-reveal><span class="sec-num">07</span><span class="sec-name">Contacto</span></div>
+      <h2 class="sec-title" data-reveal>Book me</h2>
+    </div>
+    <h3 class="contact-title" data-reveal>Trabajemos <em>juntas</em>.</h3>
+    <div class="contact-grid">
+      <a class="contact-mail" href="mailto:nataliamerkys@gmail.com" data-edit data-reveal>nataliamerkys@gmail.com</a>
+      <nav class="contact-list" aria-label="Redes" data-reveal style="--d:.08s">
+        <a href="https://instagram.com/natalia.merkys" data-edit rel="noopener"><span class="k">Instagram</span><span class="v">@natalia.merkys</span></a>
+        <a href="https://tiktok.com/@natalia.merkys" data-edit rel="noopener"><span class="k">TikTok</span><span class="v">@natalia.merkys</span></a>
+        <a href="https://wa.me/5491100000000" data-edit rel="noopener"><span class="k">WhatsApp</span><span class="v">+54 9 11 0000-0000</span></a>
+      </nav>
+      <p class="label contact-note" data-reveal>Respondo dentro de las 48 hs — Agenda 2026/27</p>
     </div>
   </section>
 </main>
 
-<footer class="site-foot">
-  <span class="mono">NM</span>
-  <span class="sm">© 2026 Natalia Merkys — Buenos Aires</span>
-  <span class="sm">Modelo &amp; creadora de contenido UGC</span>
+<footer class="site-foot container">
+  <span class="mono">Natalia Merkys</span>
+  <span class="label copy">© 2026 — Buenos Aires</span>
+  <span class="label kind">Modelo &amp; creadora de contenido UGC</span>
 </footer>
 
 </body>

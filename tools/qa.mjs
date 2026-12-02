@@ -158,7 +158,7 @@ for (const path of pages) {
       const r = ratio({ ...fg, a: 1 }, bg);
       return { sel, r: +r.toFixed(2), need: large ? 3 : 4.5 };
     };
-    const targets = [".label", ".label.accent", ".section-index", ".section-note", ".btn-c.coral", ".sec-num", ".sec-note", ".svc-desc", ".chip.coral", ".marca-chip", ".ugc .sec-title"];
+    const targets = [".label", ".label.accent", ".section-index", ".section-note", ".btn-c.coral", ".sec-num", ".sec-note", ".svc-desc", ".chip.coral", ".marca-chip", ".ugc .sec-title", ".band .sec-title", ".band .label", ".work .t", ".spec-desc", ".page-desc"];
     const out = {};
     for (const p of ["1", "2", "3"]) {
       document.documentElement.dataset.palette = p;

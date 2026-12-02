@@ -10,6 +10,7 @@ const outDir = join(root, "assets", "fonts");
 const families = {
   InstrumentSerif: "Instrument+Serif:ital@0;1",
   InterTight: "Inter+Tight:ital,wght@0,100..900;1,100..900",
+  Archivo: "Archivo:ital,wght@0,100..900;1,100..900",
   BricolageGrotesque: "Bricolage+Grotesque:opsz,wght@12..96,200..800",
   Inter: "Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900",
   BodoniModa: "Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900",
