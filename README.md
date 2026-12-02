@@ -11,6 +11,14 @@ Cada propuesta es un diseño completo e independiente (3 páginas: home, modelaj
 | B · Creator | Encaje con marcas, conversión UGC | `propuesta-creator/` |
 | C · Luxe | Exclusividad, trabajo de autor | `propuesta-luxe/` |
 
+## Publicado
+
+- **Sitio:** https://ger1211.github.io/natalia-merkys/
+- Comparador: `/` · A: `/propuesta-editorial/` · B: `/propuesta-creator/` · C: `/propuesta-luxe/`
+
+GitHub Pages deploya desde `main` (raíz), sin build. Para actualizar: commit y `git push origin main`;
+el sitio se reconstruye solo en ~1 minuto.
+
 ## Cómo verlo
 
 Servidor local (recomendado, las rutas son relativas así que abrir el HTML directo también funciona):
