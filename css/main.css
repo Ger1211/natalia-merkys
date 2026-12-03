@@ -1,13 +1,27 @@
 /* ══════════════════════════════════════════════════════════════
-   Propuesta B · Creator — Natalia Merkys
-   Marfil + tinta + coral. Grotesca display, cards redondeadas,
-   marquee de marcas, reels protagonistas. Hecha para convertir.
+   Natalia Merkys — Sitio
+   Negro + bordó + beige + blanco. Serif con cursiva y script.
+   Cards redondeadas, marquee y fotos/videos de producción.
    ══════════════════════════════════════════════════════════════ */
 
 @font-face {
-  font-family: "Bricolage Grotesque";
-  src: url("../assets/fonts/BricolageGrotesque-latin.woff2") format("woff2");
-  font-weight: 200 800;
+  font-family: "Fraunces";
+  src: url("../assets/fonts/Fraunces-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Fraunces";
+  src: url("../assets/fonts/Fraunces-Italic-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Parisienne";
+  src: url("../assets/fonts/Parisienne-latin.woff2") format("woff2");
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
@@ -27,20 +41,21 @@
 }
 
 :root {
-  --display: "Bricolage Grotesque", "Arial Black", Arial, sans-serif;
+  --display: "Fraunces", Georgia, "Times New Roman", serif;
+  --script: "Parisienne", "Segoe Script", cursive;
   --text: "Inter", "Helvetica Neue", Arial, sans-serif;
   --pad: clamp(20px, 4vw, 56px);
   --r: 20px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 
-  /* Paleta 1 · Cherry Clásico */
-  --cream: #fdf8f2;
-  --cream-2: #f6efe4;
-  --ink: #121212;
-  --coral: #f4532f;
-  --butter: #ffd84d;
-  --white: #ffffff;
-  --on-accent: #121212;
+  /* Esquema único · negro + bordó + beige + blanco */
+  --cream: #efe3d3;   /* fondo beige */
+  --cream-2: #f7f0e6; /* superficie beige claro */
+  --ink: #121010;     /* negro */
+  --coral: #6e1a2b;   /* bordó */
+  --butter: #ffffff;  /* blanco para badges y chips */
+  --white: #ffffff;   /* cards */
+  --on-accent: #fdf8f2;
 }
 
 
@@ -77,6 +92,16 @@ a { color: inherit; }
   font: 700 0.75rem/1 var(--text);
   letter-spacing: 0.14em;
   text-transform: uppercase;
+}
+
+/* Acento manuscrito */
+.script {
+  font-family: var(--script);
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--coral);
 }
 
 .pill {
@@ -145,7 +170,7 @@ a { color: inherit; }
   border: 2px solid var(--ink);
   border-radius: 14px;
   background: var(--butter);
-  font: 800 1.125rem/1 var(--display);
+  font: italic 700 1.125rem/1 var(--display);
   text-decoration: none;
   transform: rotate(-3deg);
   box-shadow: 3px 3px 0 var(--ink);
@@ -235,11 +260,17 @@ a { color: inherit; }
 
 .hero-title {
   margin: 22px 0 18px;
-  font: 700 clamp(2.9rem, 8.5vw, 6.2rem) / 0.95 var(--display);
-  letter-spacing: -0.02em;
-  text-transform: uppercase;
+  font: 500 clamp(3rem, 8.6vw, 6.4rem) / 0.98 var(--display);
+  letter-spacing: -0.025em;
+  text-transform: none;
 }
 .hero-title .line { display: block; }
+.hero-title .script {
+  display: block;
+  font-size: 1.16em;
+  line-height: 0.95;
+  margin-top: 0.04em;
+}
 .hero-title .outline {
   color: transparent;
   -webkit-text-stroke: 2px var(--ink);
@@ -374,11 +405,17 @@ a { color: inherit; }
 .sec-head { margin-bottom: clamp(32px, 5vw, 56px); }
 .sec-title {
   margin: 12px 0 0;
-  font: 700 clamp(2.2rem, 5.5vw, 3.8rem) / 1 var(--display);
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
+  font: 500 clamp(2.2rem, 5.2vw, 3.65rem) / 1.02 var(--display);
+  letter-spacing: -0.02em;
+  text-transform: none;
 }
-.sec-title em { font-style: normal; color: var(--coral); }
+.sec-title em {
+  font-family: var(--script);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.14em;
+  color: var(--coral);
+}
 .sec-note { max-width: 46ch; margin: 14px 0 0; }
 
 /* ── Sobre mí ───────────────────────────────────────────────── */
@@ -490,13 +527,14 @@ a { color: inherit; }
 }
 .card figcaption .go { font-size: 1.3rem; }
 
-/* ── UGC (bloque coral) ─────────────────────────────────────── */
-.ugc { background: var(--coral); border-block: 2px solid var(--ink); }
-.ugc .sec-title { color: var(--cream); }
-.ugc .sec-title em { color: var(--butter); }
-.ugc .sec-note { color: var(--cream); }
+/* ── Videos (bloque bordó) ─────────────────────────────────────── */
+.band { background: var(--coral); border-block: 2px solid var(--ink); }
+.band .sec-title { color: var(--cream); }
+.band .sec-title em { color: var(--butter); }
+.band .sec-note { color: var(--cream); }
+.band .label { color: var(--cream); }
 
-.ugc-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(18px, 2.5vw, 28px); }
+.video-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(18px, 2.5vw, 28px); }
 .reel-card {
   position: relative;
   display: block;
@@ -611,10 +649,11 @@ a { color: inherit; }
 .contact { background: var(--cream-2); border-top: 2px solid var(--ink); }
 .contact-title {
   margin: 0 0 18px;
-  font: 700 clamp(2.4rem, 6.5vw, 4.6rem) / 0.98 var(--display);
-  letter-spacing: -0.02em;
-  text-transform: uppercase;
+  font: 500 clamp(2.5rem, 6.4vw, 4.6rem) / 1 var(--display);
+  letter-spacing: -0.025em;
+  text-transform: none;
 }
+.contact-title .script { font-size: 1.12em; }
 .contact-title .outline {
   color: transparent;
   -webkit-text-stroke: 2px var(--coral);
@@ -647,10 +686,11 @@ a { color: inherit; }
 .page-intro { padding-block: clamp(48px, 7vw, 88px) clamp(24px, 3vw, 40px); }
 .page-title {
   margin: 18px 0 0;
-  font: 700 clamp(2.8rem, 9vw, 6rem) / 0.95 var(--display);
-  letter-spacing: -0.02em;
-  text-transform: uppercase;
+  font: 500 clamp(2.9rem, 8.5vw, 6rem) / 0.98 var(--display);
+  letter-spacing: -0.025em;
+  text-transform: none;
 }
+.page-title .script { font-size: 1.1em; }
 .page-title .outline { color: transparent; -webkit-text-stroke: 2px var(--coral); }
 .page-desc { max-width: 50ch; margin: 18px 0 0; font-size: 1.125rem; }
 
@@ -702,9 +742,9 @@ a { color: inherit; }
 .masonry figcaption { margin-top: 12px; font: 700 1rem/1.2 var(--text); }
 .masonry .c { display: block; margin-top: 4px; font-size: 0.8125rem; opacity: 0.65; }
 
-.ugc-grid { columns: 3; column-gap: clamp(16px, 2vw, 26px); }
-.ugc-grid .item { break-inside: avoid; margin: 0 0 clamp(16px, 2vw, 26px); }
-.ugc-grid button.ph {
+.video-grid { columns: 3; column-gap: clamp(16px, 2vw, 26px); }
+.video-grid .item { break-inside: avoid; margin: 0 0 clamp(16px, 2vw, 26px); }
+.video-grid button.ph {
   position: relative;
   width: 100%;
   padding: 0;
@@ -715,15 +755,15 @@ a { color: inherit; }
   box-shadow: 4px 4px 0 var(--ink);
   cursor: pointer;
 }
-.ugc-grid button.ph img { width: 100%; transition: transform 0.4s var(--ease); opacity: 0.95; }
-.ugc-grid .item:hover button.ph img { transform: scale(1.04); }
-.ugc-grid .play {
+.video-grid button.ph img { width: 100%; transition: transform 0.4s var(--ease); opacity: 0.95; }
+.video-grid .item:hover button.ph img { transform: scale(1.04); }
+.video-grid .play {
   position: absolute;
   inset: 0;
   display: grid;
   place-items: center;
 }
-.ugc-grid .play span {
+.video-grid .play span {
   width: 56px;
   height: 56px;
   display: grid;
@@ -734,7 +774,7 @@ a { color: inherit; }
   color: var(--on-accent);
   font-size: 1rem;
 }
-.ugc-grid .dur {
+.video-grid .dur {
   position: absolute;
   right: 12px;
   bottom: 12px;
@@ -744,8 +784,8 @@ a { color: inherit; }
   color: var(--cream);
   font: 700 0.75rem/1 var(--text);
 }
-.ugc-grid figcaption { margin-top: 12px; font: 700 1rem/1.2 var(--text); }
-.ugc-grid .c { display: block; margin-top: 4px; font-size: 0.8125rem; opacity: 0.65; }
+.video-grid figcaption { margin-top: 12px; font: 700 1rem/1.2 var(--text); }
+.video-grid .c { display: block; margin-top: 4px; font-size: 0.8125rem; opacity: 0.65; }
 
 /* ── Lightbox (dialog) ──────────────────────────────────────── */
 .lb {
@@ -787,6 +827,14 @@ html.js [data-reveal] {
 }
 html.js [data-reveal].is-in { opacity: 1; transform: none; }
 
+/* El contenido above-the-fold se pinta de inmediato (mejora LCP). */
+html.js .hero [data-reveal],
+html.js .page-intro [data-reveal] {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   [data-reveal] { opacity: 1; transform: none; transition: none; }
@@ -798,9 +846,9 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
 @media (max-width: 1024px) {
   .hero { grid-template-columns: 1fr; }
   .hero-visual { min-height: 480px; max-width: 480px; }
-  .card-grid, .ugc-row, .svc-grid, .steps { grid-template-columns: 1fr; }
+  .card-grid, .video-row, .svc-grid, .steps { grid-template-columns: 1fr; }
   .medidas-grid { grid-template-columns: repeat(2, 1fr); }
-  .masonry, .ugc-grid { columns: 2; }
+  .masonry, .video-grid { columns: 2; }
   .polaroid-stack { height: 460px; }
 }
 
@@ -810,11 +858,11 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
   .hero-title { font-size: clamp(2.6rem, 12vw, 3.8rem); }
   .hero-reel { width: 62%; }
   .about-grid { grid-template-columns: 1fr; }
-  .masonry, .ugc-grid { columns: 2; column-gap: 12px; }
-  .masonry .item, .ugc-grid .item { margin-bottom: 12px; }
+  .masonry, .video-grid { columns: 2; column-gap: 12px; }
+  .masonry .item, .video-grid .item { margin-bottom: 12px; }
 }
 
 @media (max-width: 420px) {
-  .masonry, .ugc-grid { columns: 1; }
+  .masonry, .video-grid { columns: 1; }
 }
 

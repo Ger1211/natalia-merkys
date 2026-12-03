@@ -36,9 +36,9 @@ if (!browser) {
 const shots = [
   { page: "", name: "home", w: 1440, h: 900 },
   { page: "", name: "home-mobile", w: 390, h: 844 },
-  { page: "modelaje.html", name: "modelaje", w: 1440, h: 900 },
-  { page: "ugc.html", name: "ugc", w: 1440, h: 900 },
-  { page: "ugc.html", name: "ugc-mobile", w: 390, h: 844 },
+  { page: "fotos.html", name: "fotos", w: 1440, h: 900 },
+  { page: "videos.html", name: "videos", w: 1440, h: 900 },
+  { page: "videos.html", name: "videos-mobile", w: 390, h: 844 },
 ];
 
 for (const s of shots) {

@@ -1,14 +1,15 @@
 # Portfolio — Natalia Merkys
 
-Sitio de **Natalia Merkys**, modelo plus size y creadora de contenido UGC en Buenos Aires.
-Tres páginas con la arquitectura de venta:
+Sitio de **Natalia Merkys**: modelo y producción de fotos y videos para marcas y lifestyle.
+Buenos Aires.
 
-> posicionamiento → credibilidad → galerías → medidas → servicios → contacto
+> posicionamiento → credibilidad → fotos y videos → medidas → servicios → contacto
 
 ## Publicado
 
 - **Sitio:** https://ger1211.github.io/natalia-merkys/
-- Páginas: `/` (home) · `/modelaje.html` · `/ugc.html`
+- Páginas: `/` (home) · `/fotos.html` · `/videos.html`
+- Redirecciones: `/modelaje.html` → fotos · `/ugc.html` → videos
 
 GitHub Pages deploya desde `main` (raíz), sin build. Para actualizar: commit y `git push origin main`;
 el sitio se reconstruye solo en ~1 minuto.
@@ -16,9 +17,9 @@ el sitio se reconstruye solo en ~1 minuto.
 ## Estructura
 
 ```
-index.html          home: hero, sobre mí, medidas, trabajo, UGC, servicios, contacto
-modelaje.html       galería de modelaje con filtros por categoría
-ugc.html            galería de contenido UGC (reels 9:16) con filtros
+index.html          home: hero, sobre mí, medidas, fotos, videos, servicios, contacto
+fotos.html          galería de fotos con filtros por categoría
+videos.html         galería de videos de producción para marcas, con filtros
 css/main.css        sistema visual completo (tokens, grilla, componentes)
 shared/js/          nav, reveal, lightbox y filtros (sin dependencias)
 assets/             placeholders SVG y fuentes woff2
@@ -28,14 +29,18 @@ comparativa/        screenshots de referencia (390 y 1440 px)
 
 ## Color
 
-Esquema único, colorido y de marca:
+- Negro `#121010` para texto y bloques (marquee, botones).
+- Bordó `#6E1A2B` para acentos, CTA y la sección de videos.
+- Beige `#EFE3D3` de fondo y beige claro `#F7F0E6` para superficies.
+- Blanco `#FFFFFF` para cards y badges.
 
-- Marfil `#FDF8F2` de fondo, con superficies `#F6EFE4`.
-- Tinta `#121212` para texto y bloques (marquee, footer).
-- Coral `#F4532F` para CTA, sección UGC y acciones.
-- Mantequilla `#FFD84D` para badges, chips y detalles.
+Contraste AA verificado en todos los pares de texto.
 
-Contraste verificado AA en todos los pares de texto.
+## Tipografía
+
+- **Fraunces** (serif variable, con itálica) para títulos y cuerpo de titulares.
+- **Parisienne** (manuscrita) para los acentos: apellido, palabras destacadas de secciones y contacto.
+- **Inter** para textos, labels y botones.
 
 ## Cómo verlo
 
@@ -54,7 +59,7 @@ con el mismo nombre y ratio (o cambiar el `src`). Para video real, cambiar
 
 ## Stack
 
-HTML + CSS + JS estático, sin build. Fuentes self-hosted (Bricolage Grotesque + Inter).
+HTML + CSS + JS estático, sin build. Fuentes self-hosted (Fraunces + Parisienne + Inter).
 
 La versión anterior (diseño "Estudio" en negro/beige/cherry) quedó guardada en la rama
 `respaldo-estudio` por si hace falta volver.

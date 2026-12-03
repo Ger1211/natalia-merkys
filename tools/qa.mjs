@@ -5,8 +5,8 @@ import { chromium } from "playwright-core";
 const base = process.argv[2] || "http://localhost:8765";
 const pages = [
   "",
-  "modelaje.html",
-  "ugc.html",
+  "fotos.html",
+  "videos.html",
 ];
 
 const browser = await chromium.launch({ channel: "msedge", headless: true });
@@ -166,7 +166,7 @@ for (const path of pages) {
     const btn = page.locator("[data-filter='beauty']").first();
     await btn.click();
     const counts = await page.evaluate(() => {
-      const items = document.querySelectorAll("#grid-modelaje [data-category], #grid-ugc [data-category]");
+      const items = document.querySelectorAll("#grid-fotos [data-category], #grid-videos [data-category]");
       const visible = [...items].filter((i) => !i.hidden).length;
       return { total: items.length, visible };
     });

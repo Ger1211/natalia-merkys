@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
+  <title>Videos — Natalia Merkys</title>
+  <meta name="description" content="Producción de video de Natalia Merkys para marcas y lifestyle: guion, grabación y edición.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Parisienne-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/main.css">
+  <script src="shared/js/nav.js" defer></script>
+  <script src="shared/js/reveal.js" defer></script>
+  <script src="shared/js/lightbox.js" defer></script>
+  <script src="shared/js/filters.js" defer></script>
+</head>
+<body>
+
+<header class="site-head">
+  <a class="brand" href="index.html" aria-label="Inicio">NM</a>
+  <nav class="head-nav" aria-label="Principal">
+    <a href="fotos.html">Fotos</a>
+    <a href="videos.html" aria-current="page">Videos</a>
+    <a href="index.html#sobre-mi">Sobre mí</a>
+    <a href="index.html#medidas">Medidas</a>
+    <a href="index.html#servicios">Servicios</a>
+  </nav>
+  <div class="head-cta">
+    <a class="btn-c coral" href="index.html#contacto">Hablemos ✦</a>
+    <button class="burger" type="button" data-menu-toggle="#menu" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+        <path d="M3 6h18M3 12h18M3 18h18"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Menú móvil">
+  <a href="fotos.html">Fotos →</a>
+  <a href="videos.html">Videos →</a>
+  <a href="index.html#sobre-mi">Sobre mí →</a>
+  <a href="index.html#medidas">Medidas →</a>
+  <a href="index.html#servicios">Servicios →</a>
+  <a href="index.html#contacto">Hablemos →</a>
+</nav>
+
+<main>
+  <section class="page-intro container">
+    <p class="label" data-reveal>Portafolio — Videos</p>
+    <h1 class="page-title" data-reveal style="--d:.06s">Videos <span class="script">de marca</span></h1>
+    <p class="page-desc" data-reveal style="--d:.12s">
+      Producción de video para marcas y lifestyle: ideas, guion, grabación y edición.
+      Material vertical listo para publicar o pautar.
+    </p>
+  </section>
+
+  <div class="container" data-reveal>
+    <div class="filters" data-filters="#grid-videos" role="group" aria-label="Filtrar por categoría">
+      <button type="button" data-filter="all" aria-pressed="true" class="is-active">Todos</button>
+      <button type="button" data-filter="marcas" aria-pressed="false">Marcas</button>
+      <button type="button" data-filter="lifestyle" aria-pressed="false">Lifestyle</button>
+      <button type="button" data-filter="moda" aria-pressed="false">Moda</button>
+      <button type="button" data-filter="beauty" aria-pressed="false">Beauty</button>
+    </div>
+  </div>
+
+  <section class="container" style="padding-bottom: clamp(64px, 9vw, 120px);">
+    <div class="video-grid" id="grid-videos">
+      <figure class="item" data-category="marcas beauty" data-reveal>
+        <button class="ph" type="button" data-lightbox-img="assets/img/placeholder/u-01.svg" data-lightbox-caption="Producción — Skincare" aria-label="Ver: Skincare">
+          <img src="assets/img/placeholder/u-01.svg" alt="Video de producción para skincare" loading="lazy">
+          <span class="play" aria-hidden="true"><span>▶</span></span>
+          <span class="dur">00:24</span>
+        </button>
+        <figcaption>Skincare — Marca<span class="c">Beauty · 2026</span></figcaption>
+      </figure>
+      <figure class="item" data-category="moda marcas" data-reveal>
+        <button class="ph" type="button" data-lightbox-img="assets/img/placeholder/u-02.svg" data-lightbox-caption="Producción — Moda" aria-label="Ver: Moda">
+          <img src="assets/img/placeholder/u-02.svg" alt="Video de producción para moda" loading="lazy">
+          <span class="play" aria-hidden="true"><span>▶</span></span>
+          <span class="dur">00:31</span>
+        </button>
+        <figcaption>Moda — Lookbook<span class="c">Fashion · 2026</span></figcaption>
+      </figure>
+      <figure class="item" data-category="lifestyle" data-reveal>
+        <button class="ph" type="button" data-lightbox-img="assets/img/placeholder/u-03.svg" data-lightbox-caption="Producción — Lifestyle" aria-label="Ver: Lifestyle">
+          <img src="assets/img/placeholder/u-03.svg" alt="Video de producción lifestyle" loading="lazy">
+          <span class="play" aria-hidden="true"><span>▶</span></span>
+          <span class="dur">00:18</span>
+        </button>
+        <figcaption>Lifestyle — Día<span class="c">Lifestyle · 2026</span></figcaption>
+      </figure>
+      <figure class="item" data-category="beauty marcas" data-reveal>
+        <button class="ph" type="button" data-lightbox-img="assets/img/placeholder/u-04.svg" data-lightbox-caption="Producción — Beauty" aria-label="Ver: Beauty">
+          <img src="assets/img/placeholder/u-04.svg" alt="Video de producción beauty" loading="lazy">
+          <span class="play" aria-hidden="true"><span>▶</span></span>
+          <span class="dur">00:42</span>
+        </button>
+        <figcaption>Beauty — Producto<span class="c">Beauty · 2026</span></figcaption>
+      </figure>
+      <figure class="item" data-category="lifestyle marcas" data-reveal>
+        <button class="ph" type="button" data-lightbox-img="assets/img/placeholder/u-05.svg" data-lightbox-caption="Producción — Gastronomía" aria-label="Ver: Gastronomía">
+          <img src="assets/img/placeholder/u-05.svg" alt="Video de producción gastronómica" loading="lazy">
+          <span class="play" aria-hidden="true"><span>▶</span></span>
+          <span class="dur">00:27</span>
+        </button>
+        <figcaption>Gastronomía — Marca<span class="c">Lifestyle · 2025</span></figcaption>
+      </figure>
+      <figure class="item" data-category="lifestyle" data-reveal>
+        <button class="ph" type="button" data-lightbox-img="assets/img/placeholder/u-06.svg" data-lightbox-caption="Producción — Home" aria-label="Ver: Home">
+          <img src="assets/img/placeholder/u-06.svg" alt="Video de producción home" loading="lazy">
+          <span class="play" aria-hidden="true"><span>▶</span></span>
+          <span class="dur">00:35</span>
+        </button>
+        <figcaption>Home — Organización<span class="c">Lifestyle · 2026</span></figcaption>
+      </figure>
+      <figure class="item" data-category="lifestyle" data-reveal>
+        <button class="ph" type="button" data-lightbox-img="assets/img/placeholder/u-07.svg" data-lightbox-caption="Producción — Fitness" aria-label="Ver: Fitness">
+          <img src="assets/img/placeholder/u-07.svg" alt="Video de producción fitness" loading="lazy">
+          <span class="play" aria-hidden="true"><span>▶</span></span>
+          <span class="dur">00:22</span>
+        </button>
+        <figcaption>Fitness — Marca<span class="c">Lifestyle · 2025</span></figcaption>
+      </figure>
+      <figure class="item" data-category="beauty" data-reveal>
+        <button class="ph" type="button" data-lightbox-img="assets/img/placeholder/u-08.svg" data-lightbox-caption="Producción — Beauty producto" aria-label="Ver: Beauty producto">
+          <img src="assets/img/placeholder/u-08.svg" alt="Video de producto beauty" loading="lazy">
+          <span class="play" aria-hidden="true"><span>▶</span></span>
+          <span class="dur">00:19</span>
+        </button>
+        <figcaption>Beauty — Detalle<span class="c">Beauty · 2026</span></figcaption>
+      </figure>
+      <figure class="item" data-category="moda" data-reveal>
+        <button class="ph" type="button" data-lightbox-img="assets/img/placeholder/u-09.svg" data-lightbox-caption="Producción — Moda" aria-label="Ver: Moda">
+          <img src="assets/img/placeholder/u-09.svg" alt="Video de try-on de moda" loading="lazy">
+          <span class="play" aria-hidden="true"><span>▶</span></span>
+          <span class="dur">00:26</span>
+        </button>
+        <figcaption>Moda — Try-on<span class="c">Fashion · 2026</span></figcaption>
+      </figure>
+      <figure class="item" data-category="marcas" data-reveal>
+        <button class="ph" type="button" data-lightbox-img="assets/img/placeholder/u-10.svg" data-lightbox-caption="Producción — Unboxing" aria-label="Ver: Unboxing">
+          <img src="assets/img/placeholder/u-10.svg" alt="Video de unboxing de marca" loading="lazy">
+          <span class="play" aria-hidden="true"><span>▶</span></span>
+          <span class="dur">00:29</span>
+        </button>
+        <figcaption>Marca — Unboxing<span class="c">Marcas · 2026</span></figcaption>
+      </figure>
+      <figure class="item" data-category="moda marcas" data-reveal>
+        <button class="ph" type="button" data-lightbox-img="assets/img/placeholder/u-11.svg" data-lightbox-caption="Producción — Lookbook" aria-label="Ver: Lookbook">
+          <img src="assets/img/placeholder/u-11.svg" alt="Video lookbook de marca" loading="lazy">
+          <span class="play" aria-hidden="true"><span>▶</span></span>
+          <span class="dur">00:38</span>
+        </button>
+        <figcaption>Moda — Campaña<span class="c">Fashion · 2025</span></figcaption>
+      </figure>
+      <figure class="item" data-category="lifestyle" data-reveal>
+        <button class="ph" type="button" data-lightbox-img="assets/img/placeholder/u-12.svg" data-lightbox-caption="Producción — Lifestyle" aria-label="Ver: Lifestyle">
+          <img src="assets/img/placeholder/u-12.svg" alt="Video lifestyle de marca" loading="lazy">
+          <span class="play" aria-hidden="true"><span>▶</span></span>
+          <span class="dur">00:16</span>
+        </button>
+        <figcaption>Lifestyle — Story<span class="c">Lifestyle · 2025</span></figcaption>
+      </figure>
+    </div>
+
+    <p style="margin-top: clamp(40px, 6vw, 72px);" data-reveal>
+      <a class="btn-c coral" href="index.html#contacto">Producir mis videos ✦</a>
+    </p>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <span class="mono">NM</span>
+  <span class="sm">© 2026 Natalia Merkys — Buenos Aires</span>
+  <span class="sm">Modelo &amp; producción de contenido</span>
+</footer>
+
+</body>
+</html>
