@@ -156,8 +156,8 @@ a { color: inherit; }
   justify-content: space-between;
   gap: 20px;
   padding: 14px var(--pad);
-  background: color-mix(in srgb, var(--cream) 88%, transparent);
-  backdrop-filter: blur(10px);
+  background: var(--ink);
+  color: var(--cream);
   border-bottom: 2px solid var(--ink);
 }
 
@@ -170,6 +170,7 @@ a { color: inherit; }
   border: 2px solid var(--ink);
   border-radius: 14px;
   background: var(--butter);
+  color: var(--coral);
   font: italic 700 1.125rem/1 var(--display);
   text-decoration: none;
   transform: rotate(-3deg);
@@ -185,7 +186,7 @@ a { color: inherit; }
   transition: background 0.2s;
 }
 .head-nav a:hover,
-.head-nav a[aria-current="page"] { background: var(--butter); }
+.head-nav a[aria-current="page"] { background: var(--butter); color: var(--ink); }
 
 .head-cta { display: flex; align-items: center; gap: 12px; }
 
@@ -195,7 +196,8 @@ a { color: inherit; }
   height: 46px;
   border: 2px solid var(--ink);
   border-radius: 12px;
-  background: var(--cream);
+  background: var(--butter);
+  color: var(--ink);
   cursor: pointer;
   padding: 0;
 }
@@ -267,9 +269,9 @@ a { color: inherit; }
 .hero-title .line { display: block; }
 .hero-title .script {
   display: block;
-  font-size: 1.16em;
-  line-height: 0.95;
-  margin-top: 0.04em;
+  font-size: 1.24em;
+  line-height: 0.92;
+  margin-bottom: 0.02em;
 }
 .hero-title .outline {
   color: transparent;
@@ -359,7 +361,7 @@ a { color: inherit; }
 /* ── Marquee ────────────────────────────────────────────────── */
 .marquee {
   overflow: hidden;
-  background: var(--ink);
+  background: var(--coral);
   color: var(--cream);
   padding-block: 14px;
   border-block: 2px solid var(--ink);
@@ -377,7 +379,7 @@ a { color: inherit; }
   text-transform: uppercase;
   white-space: nowrap;
 }
-.marquee-track .sep { color: var(--coral); }
+.marquee-track .sep { color: var(--butter); }
 @keyframes scroll { to { transform: translateX(-50%); } }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 
@@ -401,6 +403,23 @@ a { color: inherit; }
 
 /* ── Secciones ──────────────────────────────────────────────── */
 .section { padding-block: clamp(64px, 9vw, 120px); }
+
+/* Secciones de fondo negro: texto beige, acentos blancos. */
+.section--dark { background: var(--ink); color: var(--cream); }
+.section--dark .sec-title { color: var(--cream); }
+.section--dark .sec-title em { color: var(--butter); }
+.section--dark .sec-note,
+.section--dark .label { color: var(--cream); }
+.section--dark .btn-c:not(.coral):not(.ink) {
+  border-color: var(--cream);
+  color: var(--cream);
+}
+.section--dark .btn-c:not(.coral):not(.ink):hover {
+  background: var(--cream);
+  color: var(--ink);
+}
+.section--dark .step { border-color: var(--cream); }
+.section--dark .step h3 { color: var(--cream); }
 
 .sec-head { margin-bottom: clamp(32px, 5vw, 56px); }
 .sec-title {
