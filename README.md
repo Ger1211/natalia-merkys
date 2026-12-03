@@ -28,11 +28,14 @@ comparativa/        screenshots de referencia (390 y 1440 px)
 
 ## Color
 
-Esquema único: **negro `#0B0A0A` · beige `#E9DCC8` · cherry**.
+Esquema único, colorido y de marca:
 
-- Cherry claro `#D9576A` para texto y detalles sobre negro.
-- Cherry profundo `#A8202F` para texto y detalles sobre beige.
-- Bloques beige alternados sobre fondo negro (≈50/50). Títulos, subtítulos, marcos de fotos y links en cherry.
+- Marfil `#FDF8F2` de fondo, con superficies `#F6EFE4`.
+- Tinta `#121212` para texto y bloques (marquee, footer).
+- Coral `#F4532F` para CTA, sección UGC y acciones.
+- Mantequilla `#FFD84D` para badges, chips y detalles.
+
+Contraste verificado AA en todos los pares de texto.
 
 ## Cómo verlo
 
@@ -51,7 +54,10 @@ con el mismo nombre y ratio (o cambiar el `src`). Para video real, cambiar
 
 ## Stack
 
-HTML + CSS + JS estático, sin build. Fuentes self-hosted (Archivo + Inter).
+HTML + CSS + JS estático, sin build. Fuentes self-hosted (Bricolage Grotesque + Inter).
+
+La versión anterior (diseño "Estudio" en negro/beige/cherry) quedó guardada en la rama
+`respaldo-estudio` por si hace falta volver.
 
 ## Verificación
 

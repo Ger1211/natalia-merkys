@@ -61,5 +61,5 @@ El reproductor (`<dialog>`) ya funciona sin cambios.
 
 ## Fuentes
 
-En `assets/fonts/`, woff2 self-hosted (subset latin): **Archivo** (display) + **Inter** (texto).
+En `assets/fonts/`, woff2 self-hosted (subset latin): **Bricolage Grotesque** (display) + **Inter** (texto).
 Para actualizar: `node tools/fetch-fonts.mjs`.
