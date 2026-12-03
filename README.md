@@ -39,10 +39,10 @@ Contraste AA verificado en todos los pares de texto.
 ## Años
 
 `shared/js/year.js` actualiza solo:
-- la píldora del hero: "Disponible para proyectos {año}/{año+1}";
+- la píldora del hero: muestra **sólo el año en curso** (`2026`) y recién **en diciembre** pasa a `2026/2027`;
 - el footer: "© {año} Natalia Merkys — Buenos Aires".
 
-El 1 de enero cambia automáticamente según el reloj del dispositivo.
+El cambio es automático según el reloj del dispositivo.
 
 ## Tipografía
 

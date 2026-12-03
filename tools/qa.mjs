@@ -193,29 +193,39 @@ for (const path of pages) {
   await ctx.close();
 }
 
-// Año dinámico: simula el 1/1/2027 para verificar el cambio automático.
-current = "año dinámico";
-const yctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
-const yp = await yctx.newPage();
-await yp.addInitScript(() => {
-  const RealDate = Date;
-  class FakeDate extends RealDate {
-    constructor(...args) {
-      if (args.length === 0) super("2027-01-01T00:00:00");
-      else super(...args);
+// Año dinámico: la disponibilidad muestra el rango sólo en diciembre.
+current = "años";
+const yearCases = [
+  { iso: "2026-06-15T10:00:00", expected: "2026", label: "junio 2026" },
+  { iso: "2026-12-01T00:00:00", expected: "2026/2027", label: "diciembre 2026" },
+  { iso: "2027-01-01T00:00:00", expected: "2027", label: "enero 2027" },
+];
+for (const testCase of yearCases) {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  const testPage = await ctx.newPage();
+  await testPage.addInitScript((iso) => {
+    const RealDate = Date;
+    class FakeDate extends RealDate {
+      constructor(...args) {
+        if (args.length === 0) super(iso);
+        else super(...args);
+      }
+      static now() { return new RealDate(iso).getTime(); }
     }
-    static now() { return new RealDate("2027-01-01T00:00:00").getTime(); }
-  }
-  window.Date = FakeDate;
-});
-await yp.goto(`${base}/`, { waitUntil: "networkidle" });
-const years = await yp.evaluate(() => ({
-  pill: (document.querySelector(".pill")?.textContent || "").replace(/\s+/g, " ").trim(),
-  footer: (document.querySelector(".site-foot")?.textContent || "").replace(/\s+/g, " ").trim(),
-}));
-report(years.pill.includes("2027/2028"), `píldora con rango 2027/2028 (“${years.pill}”)`);
-report(years.footer.includes("2027"), `footer con © 2027 (“${years.footer}”)`);
-await yctx.close();
+    window.Date = FakeDate;
+  }, testCase.iso);
+  await testPage.goto(`${base}/`, { waitUntil: "networkidle" });
+  const state = await testPage.evaluate(() => ({
+    pill: (document.querySelector(".pill")?.textContent || "").replace(/\s+/g, " ").trim(),
+    footer: (document.querySelector(".site-foot")?.textContent || "").replace(/\s+/g, " ").trim(),
+  }));
+  const pillOk = testCase.expected.includes("/")
+    ? state.pill.includes(testCase.expected)
+    : state.pill.includes(testCase.expected) && !state.pill.includes("/");
+  report(pillOk, `${testCase.label}: “${state.pill}”`);
+  report(state.footer.includes(testCase.iso.slice(0, 4)), `${testCase.label}: footer © ${testCase.iso.slice(0, 4)}`);
+  await ctx.close();
+}
 
 await browser.close();
 if (failed.length) {

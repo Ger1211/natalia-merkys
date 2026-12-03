@@ -1,11 +1,16 @@
-/* Año dinámico: [data-year] → año actual · [data-year-range] → año/año+1.
-   Cambia solo el 1 de enero según el reloj del dispositivo. */
+/* Años dinámicos.
+   - [data-year]: año en curso (footer).
+   - [data-availability]: "año/año+1" sólo desde diciembre; el resto del año, el año en curso. */
 (() => {
-  const year = new Date().getFullYear();
+  const now = new Date();
+  const year = now.getFullYear();
+  const isDecember = now.getMonth() === 11;
+  const availability = isDecember ? `${year}/${year + 1}` : String(year);
+
   document.querySelectorAll("[data-year]").forEach((el) => {
     el.textContent = String(year);
   });
-  document.querySelectorAll("[data-year-range]").forEach((el) => {
-    el.textContent = `${year}/${year + 1}`;
+  document.querySelectorAll("[data-availability]").forEach((el) => {
+    el.textContent = availability;
   });
 })();
