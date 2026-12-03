@@ -65,6 +65,16 @@ for (const path of pages) {
   report(state.fonts, `fuentes cargadas (${state.displayFont.split(",")[0]})`);
   report(errors.length === 0, `sin errores de consola${errors.length ? ` → ${errors[0]}` : ""}`);
 
+  // Cinta: cada mitad debe cubrir el viewport o quedan huecos al desfilar
+  if (path === "") {
+    const mq = await page.evaluate(() => {
+      const t = document.querySelector(".marquee-track");
+      if (!t) return null;
+      return { half: Math.round(t.children[0].getBoundingClientRect().width), vw: window.innerWidth };
+    });
+    if (mq) report(mq.half >= mq.vw, `cinta sin huecos (mitad ${mq.half}px ≥ ${mq.vw}px)`);
+  }
+
   // Menú mobile + checks táctiles (390px, touch)
   const mctx = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
   const mp = await mctx.newPage();
@@ -95,6 +105,13 @@ for (const path of pages) {
   report(mob.smallTargets === 0, `targets táctiles ≥44px (chicos: ${mob.smallTargets})`);
   if (mob.hoverNone && mob.capOpacity !== null) {
     report(Number(mob.capOpacity) === 1, `epígrafe visible en touch (opacity ${mob.capOpacity})`);
+  }
+  if (path === "") {
+    const mqM = await mp.evaluate(() => {
+      const t = document.querySelector(".marquee-track");
+      return t ? { half: Math.round(t.children[0].getBoundingClientRect().width), vw: window.innerWidth } : null;
+    });
+    if (mqM) report(mqM.half >= mqM.vw, `cinta mobile sin huecos (mitad ${mqM.half}px ≥ ${mqM.vw}px)`);
   }
   await mctx.close();
 
