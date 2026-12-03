@@ -50,12 +50,12 @@
 
   /* Esquema único · negro + bordó + beige + blanco */
   --cream: #efe3d3;   /* fondo beige */
-  --cream-2: #f7f0e6; /* superficie beige claro */
+  --cream-2: #ffffff; /* superficie blanca */
   --ink: #121010;     /* negro */
   --coral: #6e1a2b;   /* bordó */
   --butter: #ffffff;  /* blanco para badges y chips */
   --white: #ffffff;   /* cards */
-  --on-accent: #fdf8f2;
+  --on-accent: #ffffff;
 }
 
 
@@ -466,7 +466,13 @@ a { color: inherit; }
 .chip.coral { background: var(--coral); color: var(--on-accent); }
 
 /* ── Medidas ────────────────────────────────────────────────── */
-.medidas { background: var(--butter); border-block: 2px solid var(--ink); }
+.medidas {
+  background: var(--coral);
+  border-block: 2px solid var(--ink);
+  color: var(--cream);
+}
+.medidas .sec-title { color: var(--cream); }
+.medidas .sec-head .label { color: var(--cream); }
 .medidas-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -476,7 +482,8 @@ a { color: inherit; }
   padding: clamp(20px, 2.5vw, 28px);
   border: 2px solid var(--ink);
   border-radius: var(--r);
-  background: var(--cream);
+  background: var(--white);
+  color: var(--ink);
   box-shadow: 5px 5px 0 var(--ink);
 }
 .medida .num {
@@ -815,7 +822,7 @@ a { color: inherit; }
 }
 .lb-media img { max-width: 94vw; max-height: 82vh; }
 .lb-media video { max-width: min(94vw, 960px); max-height: 82vh; display: block; }
-.lb-caption { margin: 0; padding: 12px 16px; text-align: center; font-size: 0.8125rem; color: #e8e0d2; }
+.lb-caption { margin: 0; padding: 12px 16px; text-align: center; font-size: 0.8125rem; color: var(--cream); }
 
 /* ── Reveal ─────────────────────────────────────────────────── */
 /* Sólo se oculta si hay JS: sin JS el contenido queda visible. */

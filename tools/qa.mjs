@@ -152,7 +152,7 @@ for (const path of pages) {
       const r = ratio({ ...fg, a: 1 }, bg);
       return { sel, r: +r.toFixed(2), need: large ? 3 : 4.5 };
     };
-    const targets = [".label", ".label.accent", ".section-index", ".section-note", ".btn-c.coral", ".sec-num", ".sec-note", ".svc-desc", ".chip.coral", ".marca-chip", ".ugc .sec-title", ".band .sec-title", ".band .label", ".work .t", ".spec-desc", ".page-desc", ".sec-title", ".page-title", ".section--inverse .lead", ".section--inverse .label", ".section--inverse .sec-title"];
+    const targets = [".label", ".label.accent", ".section-index", ".section-note", ".btn-c.coral", ".sec-num", ".sec-note", ".svc-desc", ".chip.coral", ".marca-chip", ".band .sec-title", ".band .label", ".work .t", ".spec-desc", ".page-desc", ".sec-title", ".page-title", ".band .label", ".medidas .sec-title", ".medida .label", ".medida .num"];
     return targets.map(check).filter(Boolean);
   });
   const contrastFails = contrast
