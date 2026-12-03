@@ -152,7 +152,7 @@ for (const path of pages) {
       const r = ratio({ ...fg, a: 1 }, bg);
       return { sel, r: +r.toFixed(2), need: large ? 3 : 4.5 };
     };
-    const targets = [".label", ".label.accent", ".section-index", ".section-note", ".btn-c.coral", ".sec-num", ".sec-note", ".svc-desc", ".chip.coral", ".marca-chip", ".band .sec-title", ".band .label", ".work .t", ".spec-desc", ".page-desc", ".sec-title", ".page-title", ".band .label", ".medidas .sec-title", ".medida .label", ".medida .num", ".section--dark .sec-title", ".section--dark .label", ".step h3", ".marquee-track span", ".head-nav a", ".svc-card p", ".svc-card h3", ".svc-card .num", ".section--dark .btn-c"];
+    const targets = [".label", ".label.accent", ".section-index", ".section-note", ".btn-c.coral", ".sec-num", ".sec-note", ".svc-desc", ".chip.coral", ".marca-chip", ".band .sec-title", ".band .label", ".work .t", ".spec-desc", ".page-desc", ".sec-title", ".page-title", ".band .label", ".medidas .sec-title", ".medida .label", ".medida .num", ".section--dark .sec-title", ".section--dark .label", ".step h3", ".marquee-track span", ".head-nav a", ".svc-card p", ".svc-card h3", ".svc-card .num", ".section--dark .btn-c", ".card .tag", ".card figcaption", ".step .n"];
     return targets.map(check).filter(Boolean);
   });
   const contrastFails = contrast

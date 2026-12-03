@@ -506,6 +506,7 @@ a { color: inherit; }
   border-radius: var(--r);
   overflow: hidden;
   background: var(--white);
+  color: var(--ink);
   text-decoration: none;
   box-shadow: 5px 5px 0 var(--ink);
   transition: transform 0.2s var(--ease), box-shadow 0.2s;
@@ -521,6 +522,7 @@ a { color: inherit; }
   border: 2px solid var(--ink);
   border-radius: 999px;
   background: var(--butter);
+  color: var(--ink);
   font: 800 0.75rem/1 var(--display);
   text-transform: uppercase;
 }
@@ -645,6 +647,7 @@ a { color: inherit; }
   height: 52px;
   border-radius: 50%;
   background: var(--butter);
+  color: var(--ink);
   border: 2px solid var(--ink);
   font: 800 1.3rem/1 var(--display);
   margin-bottom: 16px;
