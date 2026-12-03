@@ -8,13 +8,14 @@ Los valores de abajo son **de ejemplo**.
 | Dato | Valor actual (ejemplo) | Estado |
 |---|---|---|
 | Nombre | Natalia Merkys | ✅ confirmado |
-| Posicionamiento | Modelo & producción de contenido para marcas | ✅ confirmado |
+| Posicionamiento | Modelo de prendas para fotos y videos | ✅ confirmado |
 | Ciudad | Buenos Aires, Argentina | pendiente (¿CABA/GBA?) |
-| Altura | 160 cm | `data-edit` |
-| Busto | 110 cm | `data-edit` |
-| Cintura | 92 cm | `data-edit` |
-| Cadera | 121 cm | `data-edit` |
-| Talles | camperas 8 · pantalones 48/50 · calzado 39 | `data-edit` |
+| Altura | 165 cm | ✅ confirmado |
+| Contorno de busto | 114 cm | ✅ confirmado |
+| Cintura | 102 cm | ✅ confirmado |
+| Cadera | 138 cm | ✅ confirmado |
+| Cadera alta | 127 cm | ✅ confirmado |
+| Calzado | 38 | ✅ confirmado |
 
 ## Contacto
 
@@ -51,10 +52,15 @@ El reproductor (`<dialog>`) ya funciona sin cambios.
 
 ## Textos pendientes
 
-- Experiencia previa de Nati (hoy el about dice "empecé creando mi propia marca": ajustar a su historia real).
 - Marcas con las que trabajó (hoy `Marca 01…04`).
 - Servicios: **sin precio** por decisión explícita. El CTA es "Presupuesto a medida".
-- Números/estadísticas si las quiere sumar (años de experiencia, campañas producidas).
+- Números/estadísticas si los quiere sumar (campañas, años de experiencia).
+
+## Alcance del trabajo
+
+- Modela prendas para fotos y videos.
+- Puede colaborar con ideas y guion; **no edita ni produce**.
+- Grabación de su parte: sí. Edición, post y resto de la producción: a cargo del cliente.
 
 ## Fuentes
 

@@ -152,7 +152,7 @@ for (const path of pages) {
       const r = ratio({ ...fg, a: 1 }, bg);
       return { sel, r: +r.toFixed(2), need: large ? 3 : 4.5 };
     };
-    const targets = [".label", ".label.accent", ".section-index", ".section-note", ".btn-c.coral", ".sec-num", ".sec-note", ".svc-desc", ".chip.coral", ".marca-chip", ".band .sec-title", ".band .label", ".work .t", ".spec-desc", ".page-desc", ".sec-title", ".page-title", ".band .label", ".medidas .sec-title", ".medida .label", ".medida .num", ".section--dark .sec-title", ".section--dark .label", ".step h3", ".marquee-track span", ".head-nav a"];
+    const targets = [".label", ".label.accent", ".section-index", ".section-note", ".btn-c.coral", ".sec-num", ".sec-note", ".svc-desc", ".chip.coral", ".marca-chip", ".band .sec-title", ".band .label", ".work .t", ".spec-desc", ".page-desc", ".sec-title", ".page-title", ".band .label", ".medidas .sec-title", ".medida .label", ".medida .num", ".section--dark .sec-title", ".section--dark .label", ".step h3", ".marquee-track span", ".head-nav a", ".svc-card p", ".svc-card h3", ".svc-card .num", ".section--dark .btn-c"];
     return targets.map(check).filter(Boolean);
   });
   const contrastFails = contrast
@@ -175,6 +175,30 @@ for (const path of pages) {
 
   await ctx.close();
 }
+
+// Año dinámico: simula el 1/1/2027 para verificar el cambio automático.
+current = "año dinámico";
+const yctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+const yp = await yctx.newPage();
+await yp.addInitScript(() => {
+  const RealDate = Date;
+  class FakeDate extends RealDate {
+    constructor(...args) {
+      if (args.length === 0) super("2027-01-01T00:00:00");
+      else super(...args);
+    }
+    static now() { return new RealDate("2027-01-01T00:00:00").getTime(); }
+  }
+  window.Date = FakeDate;
+});
+await yp.goto(`${base}/`, { waitUntil: "networkidle" });
+const years = await yp.evaluate(() => ({
+  pill: (document.querySelector(".pill")?.textContent || "").replace(/\s+/g, " ").trim(),
+  footer: (document.querySelector(".site-foot")?.textContent || "").replace(/\s+/g, " ").trim(),
+}));
+report(years.pill.includes("2027/2028"), `píldora con rango 2027/2028 (“${years.pill}”)`);
+report(years.footer.includes("2027"), `footer con © 2027 (“${years.footer}”)`);
+await yctx.close();
 
 await browser.close();
 if (failed.length) {

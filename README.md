@@ -1,7 +1,7 @@
 # Portfolio — Natalia Merkys
 
-Sitio de **Natalia Merkys**: modelo y producción de fotos y videos para marcas y lifestyle.
-Buenos Aires.
+Sitio de **Natalia Merkys**: modelo de prendas para fotos y videos, para marcas y lifestyle.
+Buenos Aires. Ella modela y graba su parte; el guion se acuerda con el cliente y el resto de la producción queda del lado del cliente.
 
 > posicionamiento → credibilidad → fotos y videos → medidas → servicios → contacto
 
@@ -19,7 +19,7 @@ el sitio se reconstruye solo en ~1 minuto.
 ```
 index.html          home: hero, sobre mí, medidas, fotos, videos, servicios, contacto
 fotos.html          galería de fotos con filtros por categoría
-videos.html         galería de videos de producción para marcas, con filtros
+videos.html         galería de videos de modelaje para marcas, con filtros
 css/main.css        sistema visual completo (tokens, grilla, componentes)
 shared/js/          nav, reveal, lightbox y filtros (sin dependencias)
 assets/             placeholders SVG y fuentes woff2
@@ -29,12 +29,20 @@ comparativa/        screenshots de referencia (390 y 1440 px)
 
 ## Color
 
-- Negro `#121010` para texto y bloques (marquee, botones).
-- Bordó `#6E1A2B` para acentos, CTA y la sección de videos.
-- Beige `#EFE3D3` de fondo y beige claro `#F7F0E6` para superficies.
-- Blanco `#FFFFFF` para cards y badges.
+- Negro `#121010` para texto y bloques (marquee, botones, secciones).
+- Bordó `#6E1A2B` para acentos, CTA, medidas y la sección de videos.
+- Beige `#EFE3D3` de fondo.
+- Blanco `#FFFFFF` para cards, badges y superficies.
 
 Contraste AA verificado en todos los pares de texto.
+
+## Años
+
+`shared/js/year.js` actualiza solo:
+- la píldora del hero: "Disponible para proyectos {año}/{año+1}";
+- el footer: "© {año} Natalia Merkys — Buenos Aires".
+
+El 1 de enero cambia automáticamente según el reloj del dispositivo.
 
 ## Tipografía
 
